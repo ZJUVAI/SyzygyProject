@@ -200,6 +200,13 @@
         "restarts": 4,
         "max_flips_per_restart": 10000,
         "budget": "fixed iteration count; shared runner hard limit applies"
+      },
+      "sota_source_review": {
+        "checked_at": "2026-11-17",
+        "source_url": "https://arxiv.org/abs/2605.30355v4",
+        "value": 9595,
+        "scope": "Same official configuration; strongest result found in the checked source, not an exhaustive proof of global novelty.",
+        "finding": "Cosm v4 abstract reports a G70 cut of 9595; assignment not independently replayed here."
       }
     }
   },

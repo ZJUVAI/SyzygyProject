@@ -28,3 +28,22 @@ The arXiv history for [2608.04392](https://arxiv.org/abs/2608.04392) listed only
 ## Review limits
 
 The shared registry does not yet list T015. The task agent did not edit shared files. The runner's `_run` program-error and timeout controls are tested directly without registry access. End-to-end `evaluate(program_path)` still needs Sol's temporary registry admission and review. The runner remains a resource limiter, not a security boundary.
+
+## Astra search reviewed on 2026-11-17
+
+The latest saved volume is about `2.354634495068615`. Its exact rational value
+is slightly greater than the previous saved volume, about `2.3546344950686087`.
+This is a last-digit improvement, not a material geometric change or a public
+record claim. The proposal program uses an analytic volume gradient and then
+converts the points to rational points on the sphere. Seed 2 produced the saved
+construction. The source archive and generation settings are under
+`search/rsi_astra/candidate_seed2/`.
+
+Sol reran the initial, baseline, and human programs. The new witness passed
+strict replay, independent volume calculation, full-result invariance under
+changed score fields, and rejection of a damaged construction. Formal scoring
+uses exact rational arithmetic; numerical search feedback is not the certificate.
+
+Validation: `scripts/search.py audit` reported 100 passed and zero failed.
+The final full suite reported 1449 passed and 32 subtests passed. The shared
+and modified-task tests also passed in a separate 167-test run.

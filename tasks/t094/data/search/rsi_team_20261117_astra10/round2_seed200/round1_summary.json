@@ -1,0 +1,237 @@
+{
+  "task_id": "T094",
+  "route": "C",
+  "status": "pending_sol_review",
+  "plan": {
+    "task_id": "T094",
+    "route": "C: measured adaptive control on one trajectory",
+    "status": "pending_sol_review",
+    "old_self_objective": 3861,
+    "strict_improvement_target": 3860,
+    "warm_start": "tasks/t094/runs/rsi_team_20261117/own_start.json",
+    "round1_seeds": [
+      0,
+      1
+    ],
+    "round1_seconds": 60,
+    "cpu": 3,
+    "threads": 1,
+    "generation_seconds": 300,
+    "verification_seconds": 60,
+    "hyperparameters": {
+      "base_destroy": 3,
+      "max_destroy": 15,
+      "base_temperature": 2,
+      "passes": 4,
+      "pair_moves": 20,
+      "level_seconds": 3,
+      "restart_seconds": 10,
+      "epoch_seconds": 0.75
+    },
+    "communication": "After both first-round seeds, report to root, rsi_03, rsi_05; wait for the root's combined plan before round 2."
+  },
+  "attempts": [
+    {
+      "name": "round1_seed0",
+      "hyperparameters": {
+        "base_destroy": 3,
+        "max_destroy": 15,
+        "base_temperature": 2,
+        "passes": 4,
+        "pair_moves": 20,
+        "level_seconds": 3,
+        "restart_seconds": 10,
+        "epoch_seconds": 0.75
+      },
+      "seed": 0,
+      "search_seconds": 60,
+      "generation_seconds": 300,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round1_seed0/warm_start.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117/own_start.json",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "archive_sha256": {
+        "plan.json": "2cccb62b4f50feba12a640d0ccf65f113a4fcd7152d5c376a8abeb7068bc1cad",
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "47a01cd788f8b0c93fc85e73c2821c1f248e94f4e943194f4dfee6d271a5f8e1",
+        "search.cpp": "461d5aa3ec8a4079299a84f0e352ad353b509387e7b252ede873201517e3adc7",
+        "reproduce.py": "9710e195f10a8cc871379405fdc21ca8b0112adc50920e4226a22f55dd36a104",
+        "search": "7b644cbbfdfe841910786c255566ba75b72ae8ff0e02f492abfed97215892021"
+      },
+      "regeneration_command": "taskset -c 3 .venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round1_seed0/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 60.133488696068525,
+        "verification_time": 0.11466760188341141,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 60.25138562917709,
+        "seed": 0,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 300,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round1_seed0/solution.json",
+      "trace_summary": {
+        "iterations": 40222,
+        "improvements": 0,
+        "restarts": 5,
+        "epochs": 79,
+        "mean_iterations_per_second": 671.0537215189873,
+        "min_temperature": 2,
+        "max_temperature": 7.72289,
+        "min_destroy": 3,
+        "max_destroy": 15,
+        "mean_acceptance": 0.1893518759493671
+      }
+    },
+    {
+      "name": "round1_seed1",
+      "hyperparameters": {
+        "base_destroy": 3,
+        "max_destroy": 15,
+        "base_temperature": 2,
+        "passes": 4,
+        "pair_moves": 20,
+        "level_seconds": 3,
+        "restart_seconds": 10,
+        "epoch_seconds": 0.75
+      },
+      "seed": 1,
+      "search_seconds": 60,
+      "generation_seconds": 300,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round1_seed1/warm_start.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117/own_start.json",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "archive_sha256": {
+        "plan.json": "2cccb62b4f50feba12a640d0ccf65f113a4fcd7152d5c376a8abeb7068bc1cad",
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "47a01cd788f8b0c93fc85e73c2821c1f248e94f4e943194f4dfee6d271a5f8e1",
+        "search.cpp": "461d5aa3ec8a4079299a84f0e352ad353b509387e7b252ede873201517e3adc7",
+        "reproduce.py": "9710e195f10a8cc871379405fdc21ca8b0112adc50920e4226a22f55dd36a104",
+        "search": "7b644cbbfdfe841910786c255566ba75b72ae8ff0e02f492abfed97215892021"
+      },
+      "regeneration_command": "taskset -c 3 .venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round1_seed1/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 60.13479824364185,
+        "verification_time": 0.1144910641014576,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 60.251950424164534,
+        "seed": 1,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 300,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round1_seed1/solution.json",
+      "trace_summary": {
+        "iterations": 40059,
+        "improvements": 0,
+        "restarts": 5,
+        "epochs": 79,
+        "mean_iterations_per_second": 668.1799367088607,
+        "min_temperature": 2,
+        "max_temperature": 7.72289,
+        "min_destroy": 3,
+        "max_destroy": 15,
+        "mean_acceptance": 0.1832485481012658
+      }
+    }
+  ],
+  "best": "round1_seed0",
+  "best_objective": 3861,
+  "best_solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round1_seed0/solution.json",
+  "replay": {
+    "task_id": "T094",
+    "config_id": "T094-C01",
+    "validity": 1.0,
+    "combined_score": 0.9961149961149961,
+    "objective": 3861,
+    "verification_status": "exact",
+    "generation_time": 0.11433656141161919,
+    "verification_time": 0.11442391201853752,
+    "objective_value": 3861,
+    "details": {
+      "instance": "Ta051",
+      "jobs": 50,
+      "machines": 20,
+      "schedule_type": "permutation",
+      "all_operations_recomputed": true,
+      "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+      "claimed_objective_ignored": true
+    },
+    "eval_time": 0.23139452189207077,
+    "seed": 0,
+    "strict": true,
+    "budget": {
+      "generation_seconds": 300,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "threads": 1
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "linux",
+      "memory_limit_enforced": true,
+      "worker_cpu": 3
+    }
+  },
+  "claimed_score_invariance": true,
+  "broken_rejected": true,
+  "independent_objective": 3861,
+  "checkpoint": "Round 1 complete; awaiting root synthesis before round 2."
+}

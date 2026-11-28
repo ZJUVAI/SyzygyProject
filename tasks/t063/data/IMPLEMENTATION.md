@@ -42,3 +42,17 @@ The 43-set checker uses integer arithmetic only. For each selected pair `a < b`,
 - This implementation independently verifies a lower-bound witness. It does not verify the large solver certificate collection or prove the upper bound at N=212.
 - The current maintained paper discloses broad AI collaboration, but not whether AI proposed or searched for the 43-set.
 - Sol must independently replay all five program entries, check at least one valid and one deliberately broken witness, recompute a key quantity, and confirm a forged score does not change the result before acceptance.
+# Astra search update, 2026-11-17
+
+The evolution program now deletes part of a valid set and fills it again.
+It blocks all values that would complete a three-term arithmetic progression.
+The default budget is 10000 fixed trials. A zero-second budget returns the
+simple initial construction. Seeds 0, 1, and 2 gave sizes 40, 41, and 40 in
+the recorded exploration runs; the previous short search gave 35.
+
+Sol independently checked the best witness, its objective, score-field
+invariance, and rejection of a damaged construction. Sol reran the initial,
+baseline, and human entries. The relevant shared and task tests passed
+(167 tests). Evidence is in `../runs/rsi_astra_07_variant/`. These results
+improve the search program; they do not replace the stronger saved best result
+or establish a public record.

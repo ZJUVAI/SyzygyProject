@@ -1,0 +1,136 @@
+{
+  "method": "Exact forward and backward completion times; compare job-order edges on any critical path.",
+  "candidates": [
+    {
+      "file": "elite_00_3861.json",
+      "makespan": 3861,
+      "critical_operations": 227,
+      "critical_job_order_edges": 172
+    },
+    {
+      "file": "elite_01_3861.json",
+      "makespan": 3861,
+      "critical_operations": 69,
+      "critical_job_order_edges": 49
+    },
+    {
+      "file": "elite_02_3861.json",
+      "makespan": 3861,
+      "critical_operations": 144,
+      "critical_job_order_edges": 110
+    },
+    {
+      "file": "elite_03_3861.json",
+      "makespan": 3861,
+      "critical_operations": 158,
+      "critical_job_order_edges": 125
+    },
+    {
+      "file": "elite_04_3861.json",
+      "makespan": 3861,
+      "critical_operations": 69,
+      "critical_job_order_edges": 49
+    },
+    {
+      "file": "elite_05_3861.json",
+      "makespan": 3861,
+      "critical_operations": 143,
+      "critical_job_order_edges": 103
+    },
+    {
+      "file": "elite_06_3861.json",
+      "makespan": 3861,
+      "critical_operations": 143,
+      "critical_job_order_edges": 111
+    },
+    {
+      "file": "elite_07_3861.json",
+      "makespan": 3861,
+      "critical_operations": 101,
+      "critical_job_order_edges": 73
+    }
+  ],
+  "critical_edge_symmetric_difference": [
+    [
+      0,
+      163,
+      202,
+      183,
+      159,
+      121,
+      187,
+      167
+    ],
+    [
+      163,
+      0,
+      103,
+      110,
+      34,
+      92,
+      94,
+      56
+    ],
+    [
+      202,
+      103,
+      0,
+      119,
+      85,
+      133,
+      129,
+      119
+    ],
+    [
+      183,
+      110,
+      119,
+      0,
+      102,
+      146,
+      160,
+      118
+    ],
+    [
+      159,
+      34,
+      85,
+      102,
+      0,
+      90,
+      84,
+      54
+    ],
+    [
+      121,
+      92,
+      133,
+      146,
+      90,
+      0,
+      152,
+      84
+    ],
+    [
+      187,
+      94,
+      129,
+      160,
+      84,
+      152,
+      0,
+      116
+    ],
+    [
+      167,
+      56,
+      119,
+      118,
+      54,
+      84,
+      116,
+      0
+    ]
+  ],
+  "scope": "Descriptive diversity measure; no claim of predictive search benefit."
+}

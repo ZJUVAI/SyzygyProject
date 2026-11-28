@@ -1,0 +1,1120 @@
+{
+  "task_id": "T094",
+  "status": "pending_sol_review",
+  "plan": {
+    "task_id": "T094",
+    "status": "pending_sol_review",
+    "initial_self_search_objective": 3873,
+    "archive_comparison_value_provided_by_main": 3846,
+    "strict_improvement_target": 3845,
+    "warm_start": "tasks/t094/runs/rsi_sota_20261117/own_start.json",
+    "screen_seconds": 60,
+    "screen_seeds": [
+      0,
+      1
+    ],
+    "deep_seconds": 120,
+    "deep_seeds": [
+      100,
+      101
+    ],
+    "profiles": {
+      "block_descent": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 20,
+        "relink_period": 40
+      },
+      "beam_relink": {
+        "strategy": 1,
+        "destroy": 9,
+        "width": 6,
+        "branch": 3,
+        "temperature": 7,
+        "passes": 3,
+        "pair_moves": 12,
+        "relink_period": 20
+      }
+    },
+    "scope": "Self-search continuation. No comparison witness or human/reference program read. Main agent owns source and record review.",
+    "cpu": 3,
+    "threads": 1,
+    "memory_bytes": 4294967296,
+    "verification_seconds": 60
+  },
+  "attempts": [
+    {
+      "name": "smoke_block_descent",
+      "hyperparameters": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 20,
+        "relink_period": 40
+      },
+      "seed": 7,
+      "search_seconds": 0.5,
+      "generation_limit": 20.5,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/smoke_block_descent/warm_start.json",
+      "warm_start_sha256": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+      "program_sha256": {
+        "run_campaign.py": "cde99c02c8ad6854bae9d9201230a1f8a988d23fee2550cb69b36a29239aab4b",
+        "plan.json": "41afc4dc2a008c3538aed240d6848985c0f55514373b915f471477d48f952534",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/smoke_block_descent/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9930286599535244,
+        "objective": 3873,
+        "verification_status": "exact",
+        "generation_time": 0.664939384907484,
+        "verification_time": 0.11608670651912689,
+        "objective_value": 3873,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 0.7835811711847782,
+        "seed": 7,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 20.5,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/smoke_block_descent/solution.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "original_execution_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "generator_kind": "main",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "smoke_beam_relink",
+      "hyperparameters": {
+        "strategy": 1,
+        "destroy": 9,
+        "width": 6,
+        "branch": 3,
+        "temperature": 7,
+        "passes": 3,
+        "pair_moves": 12,
+        "relink_period": 20
+      },
+      "seed": 7,
+      "search_seconds": 0.5,
+      "generation_limit": 20.5,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/smoke_beam_relink/warm_start.json",
+      "warm_start_sha256": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+      "program_sha256": {
+        "run_campaign.py": "cde99c02c8ad6854bae9d9201230a1f8a988d23fee2550cb69b36a29239aab4b",
+        "plan.json": "41afc4dc2a008c3538aed240d6848985c0f55514373b915f471477d48f952534",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/smoke_beam_relink/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9930286599535244,
+        "objective": 3873,
+        "verification_status": "exact",
+        "generation_time": 0.6652795597910881,
+        "verification_time": 0.16504840180277824,
+        "objective_value": 3873,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 0.8324513994157314,
+        "seed": 7,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 20.5,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/smoke_beam_relink/solution.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "original_execution_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "generator_kind": "main",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "screen_block_descent_seed0",
+      "hyperparameters": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 20,
+        "relink_period": 40
+      },
+      "seed": 0,
+      "search_seconds": 60,
+      "generation_limit": 80,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed0/warm_start.json",
+      "warm_start_sha256": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+      "program_sha256": {
+        "run_campaign.py": "cde99c02c8ad6854bae9d9201230a1f8a988d23fee2550cb69b36a29239aab4b",
+        "plan.json": "41afc4dc2a008c3538aed240d6848985c0f55514373b915f471477d48f952534",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed0/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9945694336695112,
+        "objective": 3867,
+        "verification_status": "exact",
+        "generation_time": 60.132567163556814,
+        "verification_time": 0.11459488794207573,
+        "objective_value": 3867,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 60.249487068504095,
+        "seed": 0,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 80,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed0/solution.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "original_execution_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "generator_kind": "main",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "screen_block_descent_seed1",
+      "hyperparameters": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 20,
+        "relink_period": 40
+      },
+      "seed": 1,
+      "search_seconds": 60,
+      "generation_limit": 80,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/warm_start.json",
+      "warm_start_sha256": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+      "program_sha256": {
+        "run_campaign.py": "cde99c02c8ad6854bae9d9201230a1f8a988d23fee2550cb69b36a29239aab4b",
+        "plan.json": "41afc4dc2a008c3538aed240d6848985c0f55514373b915f471477d48f952534",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 60.13204028084874,
+        "verification_time": 0.11454904824495316,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 60.24884922429919,
+        "seed": 1,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 80,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "original_execution_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "generator_kind": "main",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "screen_beam_relink_seed0",
+      "hyperparameters": {
+        "strategy": 1,
+        "destroy": 9,
+        "width": 6,
+        "branch": 3,
+        "temperature": 7,
+        "passes": 3,
+        "pair_moves": 12,
+        "relink_period": 20
+      },
+      "seed": 0,
+      "search_seconds": 60,
+      "generation_limit": 80,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_beam_relink_seed0/warm_start.json",
+      "warm_start_sha256": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+      "program_sha256": {
+        "run_campaign.py": "cde99c02c8ad6854bae9d9201230a1f8a988d23fee2550cb69b36a29239aab4b",
+        "plan.json": "41afc4dc2a008c3538aed240d6848985c0f55514373b915f471477d48f952534",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_beam_relink_seed0/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9930286599535244,
+        "objective": 3873,
+        "verification_status": "exact",
+        "generation_time": 60.116709779947996,
+        "verification_time": 0.11440088972449303,
+        "objective_value": 3873,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 60.23341801390052,
+        "seed": 0,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 80,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_beam_relink_seed0/solution.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "original_execution_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "generator_kind": "main",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "screen_beam_relink_seed1",
+      "hyperparameters": {
+        "strategy": 1,
+        "destroy": 9,
+        "width": 6,
+        "branch": 3,
+        "temperature": 7,
+        "passes": 3,
+        "pair_moves": 12,
+        "relink_period": 20
+      },
+      "seed": 1,
+      "search_seconds": 60,
+      "generation_limit": 80,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_beam_relink_seed1/warm_start.json",
+      "warm_start_sha256": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+      "program_sha256": {
+        "run_campaign.py": "cde99c02c8ad6854bae9d9201230a1f8a988d23fee2550cb69b36a29239aab4b",
+        "plan.json": "41afc4dc2a008c3538aed240d6848985c0f55514373b915f471477d48f952534",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_beam_relink_seed1/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9930286599535244,
+        "objective": 3873,
+        "verification_status": "exact",
+        "generation_time": 60.13482329249382,
+        "verification_time": 0.11455167457461357,
+        "objective_value": 3873,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 60.251515202224255,
+        "seed": 1,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 80,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_beam_relink_seed1/solution.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "original_execution_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+      "generator_kind": "main",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "deep_seed100",
+      "hyperparameters": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 20,
+        "relink_period": 40
+      },
+      "seed": 100,
+      "search_seconds": 120,
+      "generation_limit": 140,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/deep_seed100/warm_start.json",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "program_sha256": {
+        "run_campaign.py": "cde99c02c8ad6854bae9d9201230a1f8a988d23fee2550cb69b36a29239aab4b",
+        "plan.json": "41afc4dc2a008c3538aed240d6848985c0f55514373b915f471477d48f952534",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/deep_seed100/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 120.15010567381978,
+        "verification_time": 0.11442599818110466,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 120.26669307053089,
+        "seed": 100,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 140,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/deep_seed100/solution.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "original_execution_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "generator_kind": "main",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "deep_seed101",
+      "hyperparameters": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 20,
+        "relink_period": 40
+      },
+      "seed": 101,
+      "search_seconds": 120,
+      "generation_limit": 140,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/deep_seed101/warm_start.json",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "program_sha256": {
+        "run_campaign.py": "cde99c02c8ad6854bae9d9201230a1f8a988d23fee2550cb69b36a29239aab4b",
+        "plan.json": "41afc4dc2a008c3538aed240d6848985c0f55514373b915f471477d48f952534",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/deep_seed101/reproduce.py",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 120.16543850675225,
+        "verification_time": 0.11444811150431633,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 120.28215332329273,
+        "seed": 101,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 140,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/deep_seed101/solution.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "original_execution_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "generator_kind": "main",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "exact_window_seed200",
+      "generator_kind": "window",
+      "hyperparameters": {
+        "min_window": 6,
+        "max_window": 12,
+        "method": "bounded exhaustive contiguous-window reorder"
+      },
+      "seed": 200,
+      "search_seconds": 10,
+      "generation_limit": 30,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/exact_window_seed200/warm_start.json",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "program_sha256": {
+        "exact_window": "c8564523aa741203d1af736da1306b8f5547f7fcf18176b2891975b554ed2798",
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "c12e76927dbf7a80babd212d55bad89f9c5bebf000425da4a6f0b69861a17bba",
+        "exact_window.cpp": "34eb1791324cfd68f65eed5d35955823c9e77a825619bbd2fb90a82086e4c837"
+      },
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 10.12720650807023,
+        "verification_time": 0.11458439007401466,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 10.244462981820107,
+        "seed": 200,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 30,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/exact_window_seed200/solution.json",
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/exact_window_seed200/reproduce.py",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "exact_window": "c8564523aa741203d1af736da1306b8f5547f7fcf18176b2891975b554ed2798",
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "c12e76927dbf7a80babd212d55bad89f9c5bebf000425da4a6f0b69861a17bba",
+        "exact_window.cpp": "34eb1791324cfd68f65eed5d35955823c9e77a825619bbd2fb90a82086e4c837",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0"
+      }
+    },
+    {
+      "name": "ablation_full_seed201",
+      "generator_kind": "main",
+      "hyperparameters": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 20,
+        "relink_period": 40
+      },
+      "seed": 201,
+      "search_seconds": 10,
+      "generation_limit": 30,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_full_seed201/warm_start.json",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "program_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 10.125755928456783,
+        "verification_time": 0.11479297280311584,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 10.242848917841911,
+        "seed": 201,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 30,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_full_seed201/solution.json",
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_full_seed201/reproduce.py",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "ablation_no_pairs_seed201",
+      "generator_kind": "main",
+      "hyperparameters": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 0,
+        "relink_period": 40
+      },
+      "seed": 201,
+      "search_seconds": 10,
+      "generation_limit": 30,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_no_pairs_seed201/warm_start.json",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "program_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 10.127515569329262,
+        "verification_time": 0.11443404853343964,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 10.244126092642546,
+        "seed": 201,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 30,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_no_pairs_seed201/solution.json",
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_no_pairs_seed201/reproduce.py",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "ablation_full_seed202",
+      "generator_kind": "main",
+      "hyperparameters": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 20,
+        "relink_period": 40
+      },
+      "seed": 202,
+      "search_seconds": 10,
+      "generation_limit": 30,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_full_seed202/warm_start.json",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "program_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 10.33894083276391,
+        "verification_time": 0.11462786793708801,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 10.455760546028614,
+        "seed": 202,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 30,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_full_seed202/solution.json",
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_full_seed202/reproduce.py",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    },
+    {
+      "name": "ablation_no_pairs_seed202",
+      "generator_kind": "main",
+      "hyperparameters": {
+        "strategy": 0,
+        "destroy": 4,
+        "width": 1,
+        "branch": 1,
+        "temperature": 3,
+        "passes": 4,
+        "pair_moves": 0,
+        "relink_period": 40
+      },
+      "seed": 202,
+      "search_seconds": 10,
+      "generation_limit": 30,
+      "verification_limit": 60,
+      "cpu": 3,
+      "threads": 1,
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_no_pairs_seed202/warm_start.json",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "program_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      },
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 10.126388315111399,
+        "verification_time": 0.11452663689851761,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 10.243234619498253,
+        "seed": 202,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 30,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_no_pairs_seed202/solution.json",
+      "command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_no_pairs_seed202/reproduce.py",
+      "archive_reproduction_note": "reproduce.py recompiles the archived C++ source and uses the archived warm_start.json. Search uses a wall-clock cutoff, so newly generated output can vary with machine speed; replay of solution.json recomputes the saved result exactly.",
+      "archive_sha256": {
+        "warm_start.json": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "candidate.py": "ded7f8ad53b463ced2e736bf3dd6f32ee86bf1872463a9311b5f150e1d88d0bf",
+        "search.cpp": "cb2a9ca90ce17b9f136ea758512e112e53b6242e8071c9829efbe5ab4396c326",
+        "reproduce.py": "63a10ed1f136b295012f3e5004adf4985250db6b4b2108e00f1890c223fc14b0",
+        "search": "b3a3b369bb31d6c341324c94d6d4261e51106de8823a971e3b71f7718a85bc66"
+      }
+    }
+  ],
+  "screen_best": "screen_block_descent_seed1",
+  "screen_best_objective": 3861,
+  "best": "screen_block_descent_seed1",
+  "best_objective": 3861,
+  "best_solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+  "selected_hyperparameters": {
+    "strategy": 0,
+    "destroy": 4,
+    "width": 1,
+    "branch": 1,
+    "temperature": 3,
+    "passes": 4,
+    "pair_moves": 20,
+    "relink_period": 40
+  },
+  "replay": {
+    "task_id": "T094",
+    "config_id": "T094-C01",
+    "validity": 1.0,
+    "combined_score": 0.9961149961149961,
+    "objective": 3861,
+    "verification_status": "exact",
+    "generation_time": 0.11432700231671333,
+    "verification_time": 0.11439154297113419,
+    "objective_value": 3861,
+    "details": {
+      "instance": "Ta051",
+      "jobs": 50,
+      "machines": 20,
+      "schedule_type": "permutation",
+      "all_operations_recomputed": true,
+      "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+      "claimed_objective_ignored": true
+    },
+    "eval_time": 0.2307518869638443,
+    "seed": 0,
+    "strict": true,
+    "budget": {
+      "generation_seconds": 60,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "threads": 1
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "linux",
+      "memory_limit_enforced": true,
+      "worker_cpu": 3
+    }
+  },
+  "claimed_score_invariance": true,
+  "broken_rejected": true,
+  "independent_check": {
+    "method": "full 21 by 51 completion-time table, machine outer loop",
+    "objective": 3861,
+    "matches": true
+  },
+  "elapsed_seconds": 483.5266289114952,
+  "self_start_improved": true,
+  "main_agent_review_required_for_record_comparison": true,
+  "replay_command": "taskset -c 3 .venv/bin/python -m mathbench replay T094 /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json --output /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/repeat_replay",
+  "paired_ablation": {
+    "changed_parameter": "pair_moves",
+    "paired_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+    "pairs": [
+      {
+        "seed": 201,
+        "seconds_each": 10,
+        "full_objective": 3861,
+        "without_pair_moves_objective": 3861,
+        "full_attempt": "ablation_full_seed201",
+        "without_pair_attempt": "ablation_no_pairs_seed201"
+      },
+      {
+        "seed": 202,
+        "seconds_each": 10,
+        "full_objective": 3861,
+        "without_pair_moves_objective": 3861,
+        "full_attempt": "ablation_full_seed202",
+        "without_pair_attempt": "ablation_no_pairs_seed202"
+      }
+    ],
+    "interpretation": "Two paired local comparisons from the same post-search incumbent. Other neighborhood, temperature and relinking settings are unchanged. These runs do not attribute the full 3873-start improvement to pair insertion."
+  },
+  "best_regeneration_command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/reproduce.py",
+  "invalid_attempts": [],
+  "finalization_complete": true,
+  "build_environment": {
+    "compiler": "g++ (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0",
+    "flags": [
+      "-O3",
+      "-std=c++17"
+    ],
+    "cpu": 3,
+    "threads": 1
+  }
+}

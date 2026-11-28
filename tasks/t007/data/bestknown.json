@@ -131,6 +131,13 @@
       "parameters": {
         "circle_count": 21,
         "covering_circle_radius": 1
+      },
+      "reporting_comparison": {
+        "human_best_value": null,
+        "human_best_status": "not_established_for_this_configuration",
+        "note": "Only a locally reconstructed classical covering baseline is established.",
+        "reviewed_at": "2026-11-17",
+        "scope": "Source-role audit of the existing archive; no change to the frozen normalization baseline."
       }
     }
   },

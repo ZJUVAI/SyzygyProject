@@ -1,0 +1,51 @@
+{
+  "task_id": "T094",
+  "route": "C: measured adaptive control on one trajectory",
+  "status": "pending_sol_review",
+  "old_self_objective": 3861,
+  "strict_improvement_target": 3860,
+  "warm_start": "tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/elite_07_3861.json",
+  "round1_seeds": [
+    0,
+    1
+  ],
+  "round1_seconds": 60,
+  "cpu": 3,
+  "threads": 1,
+  "generation_seconds": 300,
+  "verification_seconds": 60,
+  "hyperparameters": {
+    "base_destroy": 3,
+    "max_destroy": 9,
+    "base_temperature": 2,
+    "passes": 4,
+    "pair_moves": 20,
+    "level_seconds": 3,
+    "restart_seconds": 10,
+    "epoch_seconds": 0.75,
+    "temperature_cap": 4,
+    "acceptance_slack": 25
+  },
+  "communication": "After both first-round seeds, report to root, rsi_03, rsi_05; wait for the root's combined plan before round 2.",
+  "round2_seeds": [
+    200,
+    201
+  ],
+  "round2_seconds": 120,
+  "component_provenance": {
+    "A": {
+      "source": "tasks/t094/runs/rsi_team_20261117_astra03/search.cpp",
+      "copied_function_sha256": "7c9e805c00173bde09f6ea3712dc0b922e55d9ee8dc74e1181c9cc7473180985",
+      "method": "critical operation slack weights; first four removals are nonadjacent"
+    },
+    "B": {
+      "source": "tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/elite_07_3861.json",
+      "method": "independently replayed distinct 3861 elite; Kendall distance 20 from the initial shared start"
+    },
+    "C": {
+      "source": "round1_diagnostics.json",
+      "method": "destruction cap 9, temperature cap 4, incumbent objective bound best+25, original insertion and pair local kernels"
+    }
+  },
+  "interpretation": "Combined method and changed starting permutation. Gains cannot be assigned to one component."
+}

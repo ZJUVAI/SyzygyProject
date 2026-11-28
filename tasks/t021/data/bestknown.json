@@ -147,6 +147,14 @@
         "claimed_score_ignored": true,
         "witness": "data/reference/public_c01.json",
         "witness_sha256": "cfcc0b7517f6fa612b169b6ba560e756fc107738803a9bfedb87530386186001"
+      },
+      "reporting_comparison": {
+        "human_best_value": 439,
+        "human_best_status": "reported_traditional_search_not_reproduced_from_source",
+        "source": "https://arxiv.org/html/2406.15317v3",
+        "note": "The paper reports a traditional GPU beam search. The reproduced triangular-grid baseline is only 261. The source witness was unavailable in the archived review.",
+        "reviewed_at": "2026-11-17",
+        "scope": "Source-role audit of the existing archive; no change to the frozen normalization baseline."
       }
     }
   },

@@ -1,0 +1,205 @@
+{
+  "task_id": "T005",
+  "config_id": "T005-C01",
+  "status": "pending_main_review",
+  "created_utc": "2026-11-17T14:12:46.791910+00:00",
+  "method": "Exact contraction of own prior candidate centroids; reduce old 1.00001 expansion and bisect the exact feasible boundary.",
+  "results": [
+    {
+      "task_id": "T005",
+      "config_id": "T005-C01",
+      "validity": 1.0,
+      "combined_score": 0.9999999999999075,
+      "objective": "[3359245152241348948282990649757/4259352177961931618146173583360,1293658965941685730936763761/2841072272208896975425612803]",
+      "verification_status": "certified",
+      "generation_time": 0.3653504513204098,
+      "verification_time": 0.11471477150917053,
+      "objective_value": "664835211377519365350633348495563337493271120311144655335630245125502861922044169977833182472163302311408397223/421488634682911180828937540542656649415590000000000000000000000000000000000000000000000000000000000000000000000",
+      "details": {
+        "objective_interval": [
+          "63974709019346203080910001459007038136144956860129014003994608493208764111745552108055359879031185505510791663/40558340318544283438256253901274507773953000000000000000000000000000000000000000000000000000000000000000000000",
+          "664835211377519365350633348495563337493271120311144655335630245125502861922044169977833182472163302311408397223/421488634682911180828937540542656649415590000000000000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "exact_side_coefficients": [
+          "3359245152241348948282990649757/4259352177961931618146173583360",
+          "1293658965941685730936763761/2841072272208896975425612803"
+        ],
+        "triangle_pairs_checked": 6,
+        "claimed_score_ignored": true,
+        "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+      },
+      "eval_time": 0.48341671004891396,
+      "seed": 17,
+      "strict": true,
+      "budget": {
+        "generation_seconds": 25,
+        "verification_seconds": 60,
+        "memory_bytes": 4294967296,
+        "threads": 1
+      },
+      "environment": {
+        "python": "3.13.12",
+        "platform": "linux",
+        "memory_limit_enforced": true,
+        "worker_cpu": 6
+      }
+    },
+    {
+      "task_id": "T005",
+      "config_id": "T005-C01",
+      "validity": 1.0,
+      "combined_score": 0.9999999999999749,
+      "objective": "[25935425981804307876213082421/24073346174881156300800000000,505557526372088/1751302643650611]",
+      "verification_status": "certified",
+      "generation_time": 0.3145725429058075,
+      "verification_time": 0.11437753960490227,
+      "objective_value": "926500880163407190938003538940725593874157396614547002042130066717601076876358891408822783/587378021394943466741250000000000000000000000000000000000000000000000000000000000000000000",
+      "details": {
+        "objective_interval": [
+          "1575051496277792224594606016199233509586067574244729903471621113419921801864367120077781073/998542636371403893460125000000000000000000000000000000000000000000000000000000000000000000",
+          "926500880163407190938003538940725593874157396614547002042130066717601076876358891408822783/587378021394943466741250000000000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "exact_side_coefficients": [
+          "25935425981804307876213082421/24073346174881156300800000000",
+          "505557526372088/1751302643650611"
+        ],
+        "triangle_pairs_checked": 6,
+        "claimed_score_ignored": true,
+        "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+      },
+      "eval_time": 0.4315794073045254,
+      "seed": 29,
+      "strict": true,
+      "budget": {
+        "generation_seconds": 25,
+        "verification_seconds": 60,
+        "memory_bytes": 4294967296,
+        "threads": 1
+      },
+      "environment": {
+        "python": "3.13.12",
+        "platform": "linux",
+        "memory_limit_enforced": true,
+        "worker_cpu": 6
+      }
+    }
+  ],
+  "best_seed": 29,
+  "best_candidate": "tasks/t005/runs/rsi_astra_refine/seed29/solution.json",
+  "best_result": {
+    "task_id": "T005",
+    "config_id": "T005-C01",
+    "validity": 1.0,
+    "combined_score": 0.9999999999999749,
+    "objective": "[25935425981804307876213082421/24073346174881156300800000000,505557526372088/1751302643650611]",
+    "verification_status": "certified",
+    "generation_time": 0.3145725429058075,
+    "verification_time": 0.11437753960490227,
+    "objective_value": "926500880163407190938003538940725593874157396614547002042130066717601076876358891408822783/587378021394943466741250000000000000000000000000000000000000000000000000000000000000000000",
+    "details": {
+      "objective_interval": [
+        "1575051496277792224594606016199233509586067574244729903471621113419921801864367120077781073/998542636371403893460125000000000000000000000000000000000000000000000000000000000000000000",
+        "926500880163407190938003538940725593874157396614547002042130066717601076876358891408822783/587378021394943466741250000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "exact_side_coefficients": [
+        "25935425981804307876213082421/24073346174881156300800000000",
+        "505557526372088/1751302643650611"
+      ],
+      "triangle_pairs_checked": 6,
+      "claimed_score_ignored": true,
+      "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+    },
+    "eval_time": 0.4315794073045254,
+    "seed": 29,
+    "strict": true,
+    "budget": {
+      "generation_seconds": 25,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "threads": 1
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "linux",
+      "memory_limit_enforced": true,
+      "worker_cpu": 6
+    }
+  },
+  "replay": {
+    "task_id": "T005",
+    "config_id": "T005-C01",
+    "validity": 1.0,
+    "combined_score": 0.9999999999999749,
+    "objective": "[25935425981804307876213082421/24073346174881156300800000000,505557526372088/1751302643650611]",
+    "verification_status": "certified",
+    "generation_time": 0.1145315170288086,
+    "verification_time": 0.11438490077853203,
+    "objective_value": "926500880163407190938003538940725593874157396614547002042130066717601076876358891408822783/587378021394943466741250000000000000000000000000000000000000000000000000000000000000000000",
+    "details": {
+      "objective_interval": [
+        "1575051496277792224594606016199233509586067574244729903471621113419921801864367120077781073/998542636371403893460125000000000000000000000000000000000000000000000000000000000000000000",
+        "926500880163407190938003538940725593874157396614547002042130066717601076876358891408822783/587378021394943466741250000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "exact_side_coefficients": [
+        "25935425981804307876213082421/24073346174881156300800000000",
+        "505557526372088/1751302643650611"
+      ],
+      "triangle_pairs_checked": 6,
+      "claimed_score_ignored": true,
+      "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+    },
+    "eval_time": 0.23135991767048836,
+    "seed": 0,
+    "strict": true,
+    "budget": {
+      "generation_seconds": 300,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "threads": 1
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "linux",
+      "memory_limit_enforced": true,
+      "worker_cpu": 6
+    }
+  },
+  "complete_score_claim_invariance": true,
+  "malformed_rejected": true,
+  "independent_audit": {
+    "exact_side": "505557526372088*sqrt(3)/1751302643650611 + 25935425981804307876213082421/24073346174881156300800000000",
+    "unit_sides_checked": 12,
+    "pairs_checked": 6,
+    "method": "SymPy algebraic expressions; exact polygon clipping and intersection area, independent of formal ordered-field separating axes"
+  },
+  "program_sha256": "50f33e7901ab8c170ff2474ed75e579a6fd06efd865630c734b00f4043a4497a",
+  "input_sha256": {
+    "seed17.json": "b53d88fa06eb6762777eb3c8a3143aadcfb75791399b46cae663143a19c57c3d",
+    "seed29.json": "c07423f6cdddc1479d4456d8d17b8b461351ac1689e7a163e3244b1066aedb72"
+  },
+  "comparison_witnesses_read": false,
+  "seeds": [
+    17,
+    29
+  ],
+  "budget": {
+    "total_search_cutoff_seconds": 40,
+    "per_seed_iterations": 50,
+    "threads": 1,
+    "cpu": 6,
+    "generation_seconds": 25,
+    "verification_seconds": 60,
+    "memory_bytes": 4294967296
+  },
+  "actual_search_seconds": 0.3696441128849983,
+  "environment": {
+    "python": "3.13.12 (main, Mar 10 2026, 18:17:38) [Clang 21.1.4 ]",
+    "platform": "Linux-3.10.0-1160.el7.x86_64-x86_64-with-glibc2.31",
+    "cpu_affinity": [
+      6
+    ]
+  },
+  "command": "taskset -c 6 .venv/bin/python tasks/t005/runs/rsi_astra_refine/run.py",
+  "replay_command": "taskset -c 6 .venv/bin/python -m mathbench replay T005 tasks/t005/runs/rsi_astra_refine/seed29/solution.json --config T005-C01",
+  "limitations": "This refines only the current fixed orientations and uniformly scaled centroids. It does not prove global optimality."
+}

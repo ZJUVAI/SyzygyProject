@@ -1,0 +1,21 @@
+{
+  "task_id": "T094",
+  "status": "pending_sol_review",
+  "initial_self_search_objective": 3873,
+  "archive_comparison_value_provided_by_main": 3846,
+  "strict_improvement_target": 3845,
+  "warm_start": "tasks/t094/runs/rsi_sota_20261117/own_start.json",
+  "screen_seconds": 60,
+  "screen_seeds": [0, 1],
+  "deep_seconds": 120,
+  "deep_seeds": [100, 101],
+  "profiles": {
+    "block_descent": {"strategy": 0, "destroy": 4, "width": 1, "branch": 1, "temperature": 3, "passes": 4, "pair_moves": 20, "relink_period": 40},
+    "beam_relink": {"strategy": 1, "destroy": 9, "width": 6, "branch": 3, "temperature": 7, "passes": 3, "pair_moves": 12, "relink_period": 20}
+  },
+  "scope": "Self-search continuation. No comparison witness or human/reference program read. Main agent owns source and record review.",
+  "cpu": 3,
+  "threads": 1,
+  "memory_bytes": 4294967296,
+  "verification_seconds": 60
+}

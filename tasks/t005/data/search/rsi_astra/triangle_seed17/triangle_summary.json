@@ -1,0 +1,108 @@
+{
+  "task_id": "T005",
+  "configuration": "T005-C01",
+  "direction": "minimize",
+  "status": "pending_main_review",
+  "created_utc": "2026-11-17T13:58:50.657793+00:00",
+  "python": "3.13.12 (main, Mar 10 2026, 18:17:38) [Clang 21.1.4 ]",
+  "platform": "Linux-3.10.0-1160.el7.x86_64-x86_64-with-glibc2.31",
+  "search_seconds": 20.0,
+  "seeds": [
+    17,
+    29
+  ],
+  "command": "tasks/t001/runs/rsi_astra/runner.py --tasks 5 --program tasks/t005/runs/rsi_astra/triangle_search.py --seconds 20 --seeds 17 29 --label triangle",
+  "comparison_witnesses_read": false,
+  "warm_start": null,
+  "results": [
+    {
+      "name": "triangle_seed17",
+      "program": "tasks/t005/runs/rsi_astra/triangle_search.py",
+      "program_sha256": "c2be2fbbecba168d32ad992681d7db97a6ad653be4e634cc231474d4a22b57b3",
+      "result": {
+        "task_id": "T005",
+        "config_id": "T005-C01",
+        "validity": 1.0,
+        "combined_score": 0.9999936602942291,
+        "objective": "[18471430051252231890804511043/12889837702404976685356933440,694787978905731465831399967/8337455746867146147490700655]",
+        "verification_status": "certified",
+        "generation_time": 23.71087346598506,
+        "verification_time": 0.7654826082289219,
+        "objective_value": "3320238930024595398464433445650106182318199631092151821558389330657397569413282736517369491926261019358819567/2104933790256030905685243208867252780050000000000000000000000000000000000000000000000000000000000000000000000",
+        "details": {
+          "objective_interval": [
+            "106498229830977588252632770898210953017753573072767133899042676643727846003446892266287835074789583749562109/67516744215759481880470065190081692945000000000000000000000000000000000000000000000000000000000000000000000",
+            "3320238930024595398464433445650106182318199631092151821558389330657397569413282736517369491926261019358819567/2104933790256030905685243208867252780050000000000000000000000000000000000000000000000000000000000000000000000"
+          ],
+          "exact_side_coefficients": [
+            "18471430051252231890804511043/12889837702404976685356933440",
+            "694787978905731465831399967/8337455746867146147490700655"
+          ],
+          "triangle_pairs_checked": 6,
+          "claimed_score_ignored": true,
+          "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+        },
+        "eval_time": 24.4790076315403,
+        "seed": 17,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 45,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 0
+        }
+      }
+    },
+    {
+      "name": "triangle_seed29",
+      "program": "tasks/t005/runs/rsi_astra/triangle_search.py",
+      "program_sha256": "c2be2fbbecba168d32ad992681d7db97a6ad653be4e634cc231474d4a22b57b3",
+      "result": {
+        "task_id": "T005",
+        "config_id": "T005-C01",
+        "validity": 1.0,
+        "combined_score": 0.9999936602942266,
+        "objective": "[130086588267269/130085287414395,1167535095767087/3502605287301222]",
+        "verification_status": "certified",
+        "generation_time": 22.347151182591915,
+        "verification_time": 0.2646961100399494,
+        "objective_value": "28184484563231881654648503528954011631276048163259456166180131305940327346146438223861363461290913/17868133941088589700074662380000000000000000000000000000000000000000000000000000000000000000000000",
+        "details": {
+          "objective_interval": [
+            "47913623757494198812902455999221819773169281877541075482506223220098555475921354985532960821721103/30375827699850602490126926046000000000000000000000000000000000000000000000000000000000000000000000",
+            "28184484563231881654648503528954011631276048163259456166180131305940327346146438223861363461290913/17868133941088589700074662380000000000000000000000000000000000000000000000000000000000000000000000"
+          ],
+          "exact_side_coefficients": [
+            "130086588267269/130085287414395",
+            "1167535095767087/3502605287301222"
+          ],
+          "triangle_pairs_checked": 6,
+          "claimed_score_ignored": true,
+          "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+        },
+        "eval_time": 22.614599630236626,
+        "seed": 29,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 45,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 0
+        }
+      }
+    }
+  ],
+  "limitations": "Wall-clock search depends on machine speed. Local resource runner is not a security sandbox. No public-record claim."
+}

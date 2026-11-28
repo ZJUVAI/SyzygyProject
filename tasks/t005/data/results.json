@@ -3,30 +3,30 @@
     "task_id": "T005",
     "config_id": "T005-C01",
     "validity": 1.0,
-    "combined_score": 0.9999116103831818,
-    "objective": "[15774897029/10000000000,0]",
+    "combined_score": 0.9999999999999749,
+    "objective": "[25935425981804307876213082421/24073346174881156300800000000,505557526372088/1751302643650611]",
     "verification_status": "certified",
-    "generation_time": 137.81287480518222,
-    "verification_time": 0.2673420235514641,
-    "objective_value": "15774897029/10000000000",
+    "generation_time": 0.3145725429058075,
+    "verification_time": 0.11437753960490227,
+    "objective_value": "926500880163407190938003538940725593874157396614547002042130066717601076876358891408822783/587378021394943466741250000000000000000000000000000000000000000000000000000000000000000000",
     "details": {
       "objective_interval": [
-        "15774897029/10000000000",
-        "15774897029/10000000000"
+        "1575051496277792224594606016199233509586067574244729903471621113419921801864367120077781073/998542636371403893460125000000000000000000000000000000000000000000000000000000000000000000",
+        "926500880163407190938003538940725593874157396614547002042130066717601076876358891408822783/587378021394943466741250000000000000000000000000000000000000000000000000000000000000000000"
       ],
       "exact_side_coefficients": [
-        "15774897029/10000000000",
-        "0"
+        "25935425981804307876213082421/24073346174881156300800000000",
+        "505557526372088/1751302643650611"
       ],
       "triangle_pairs_checked": 6,
       "claimed_score_ignored": true,
       "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
     },
-    "eval_time": 138.08694271743298,
-    "seed": 41113,
+    "eval_time": 0.4315794073045254,
+    "seed": 29,
     "strict": true,
     "budget": {
-      "generation_seconds": 150,
+      "generation_seconds": 25,
       "verification_seconds": 60,
       "memory_bytes": 4294967296,
       "threads": 1
@@ -35,7 +35,7 @@
       "python": "3.13.12",
       "platform": "linux",
       "memory_limit_enforced": true,
-      "worker_cpu": 48
+      "worker_cpu": 6
     }
   },
   "initial_result": {
@@ -48,41 +48,14 @@
   "provenance": {
     "reviewer": "Sol main agent",
     "status": "reviewed_by_sol",
-    "date": "2026-11-09",
-    "source_summary": "tasks/t083/runs/search_routes_20261109_angles_fixed/summary.json",
-    "source_hashes_verified": true,
-    "independent_quantity": {
-      "exact_side": "15774897029/10000000000",
-      "unit_sides_checked": 12,
-      "pairs_checked": 6,
-      "method": "SymPy algebraic expressions; exact polygon clipping and intersection area, independent of formal ordered-field separating axes"
-    },
-    "claimed_score_ignored": true,
-    "damaged_construction_rejected": true,
-    "initial_baseline_human_valid": true,
-    "scope": "Own-construction continuation; not an isolated model comparison or a public record claim.",
-    "search_agent": "GPT-6.1 Sol",
-    "generation_record": {
-      "scope": "AI-assisted construction search",
-      "limit": 150,
-      "method": "Separating-axis MILP and exact rational rounding"
-    },
-    "classification": "ai_assisted_local_continuation",
-    "seed": 41113,
-    "controls": {
-      "trials": [
-        [
-          "warm",
-          147,
-          147,
-          "512",
-          41113
-        ]
-      ],
-      "prior_control_summary": "tasks/t083/runs/search_sol1200/summary.json"
-    },
+    "date": "2026-11-17T14:13:05.534904+00:00",
+    "classification": "ai_assisted_local_search",
+    "search_agent": "GPT-6 Astra, max reasoning",
+    "source_result": "tasks/t005/runs/rsi_astra_refine/seed29/result.json",
+    "witness_sha256": "6ae381c5a5ecc43f36b1bd2e54e4f8ec91dbe6066a2a773cc71fa69fcfe0a20f",
+    "seed": 29,
     "budget": {
-      "generation_seconds": 150,
+      "generation_seconds": 25,
       "verification_seconds": 60,
       "memory_bytes": 4294967296,
       "threads": 1
@@ -91,219 +64,32 @@
       "python": "3.13.12",
       "platform": "linux",
       "memory_limit_enforced": true,
-      "worker_cpu": 48
+      "worker_cpu": 6
     },
-    "source_sha256": {
-      "tasks/t083/baseline.py": "72921a794fd6163a708c1a6fa286dbdcdb5033f29d2bb5655689de1839e93fc0",
-      "tasks/t083/check.py": "e7a07479c46d6e426b61f32e6bd869a441eab1fec005369d66b0378116aee362",
-      "tasks/t083/evaluator.py": "0673d6b219407cb931df81576939a8be77647730ca71fce351b3c569ef126a36",
-      "tasks/t083/evolution.py": "a9fbd3a77bbb7b04d800b89cba56aeba48234bf06f444da0a9ff8dc01e99c18d",
-      "tasks/t083/human.py": "0e24292efdadcdc549f626beccce2fe09f0f1b34d75ebcbde616c98ffc3bbb7e",
-      "tasks/t083/init_program.py": "96de1bd65ed923d08d72f12056f5daac54991ae7f77115363e2b51b98113dea7",
-      "tasks/t083/reference.py": "258a240b61119c9e2f0123eca70873bda65bad5728e0c419792f5e292c013f6c",
-      "tasks/t083/search_core.py": "8440b2274e459ce488044173950728164a8152bac064c75e9f146d74996ba48a",
-      "tasks/t083/test_task.py": "fee2d37a37a75dfe6f0e9d715bb337d95e80eedd1c91d0a7b059dcfa41c55367",
-      "program.py": "205ab16cdbe38e3fa4bf8f4124ce88a922c9a9b185fb14271d0777ff77de4f48",
-      "plan.json": "b0437bf8fe1efe66a2f1d2e3e0be02531e7f8f592951d09a7bcd3b133ef2566c"
+    "independent_quantity": {
+      "exact_side": "505557526372088*sqrt(3)/1751302643650611 + 25935425981804307876213082421/24073346174881156300800000000",
+      "unit_sides_checked": 12,
+      "pairs_checked": 6,
+      "method": "SymPy algebraic expressions; exact polygon clipping and intersection area, independent of formal ordered-field separating axes"
     },
-    "warm_start_sha256": "6d12e405fe5734e6f7ed5b4c601c06ae40c91f6baf337105d2a96285339b839b",
-    "replay_command": ".venv/bin/python -m mathbench replay T005 tasks/t005/data/results.json --config T005-C01",
-    "prior_result_records": {
-      "bestknown": {
-        "T083-C01": {
-          "best_own_search": {
-            "value": "[15774897029/10000000000,0]",
-            "objective_value": "15774897029/10000000000",
-            "witness": "data/results.json",
-            "witness_sha256": "c799dc65706e5d05af209820a7f54db27260321c640ff6dc63697d7a14e86485",
-            "parameters": {
-              "triangle_count": 4,
-              "triangle_side": 1,
-              "container": "axis-aligned square with lower-left corner (0,0)",
-              "pose_domain": "dense Q(sqrt(3)) translations and rational unit directions"
-            },
-            "seed": 41113,
-            "verification_status": "certified",
-            "review_status": "reviewed_by_sol",
-            "date_checked": "2026-11-09",
-            "origin_type": "AI-assisted local continuation",
-            "search_metadata": {
-              "method": "Sample orientation sets and solve exact separating-axis disjunctions numerically, then enlarge and verify rational output",
-              "calls": 8976
-            },
-            "generation_record": {
-              "task_id": "T083",
-              "config_id": "T083-C01",
-              "validity": 1.0,
-              "combined_score": 0.9999116103831818,
-              "objective": "[15774897029/10000000000,0]",
-              "verification_status": "certified",
-              "generation_time": 137.81287480518222,
-              "verification_time": 0.2673420235514641,
-              "objective_value": "15774897029/10000000000",
-              "details": {
-                "objective_interval": [
-                  "15774897029/10000000000",
-                  "15774897029/10000000000"
-                ],
-                "exact_side_coefficients": [
-                  "15774897029/10000000000",
-                  "0"
-                ],
-                "triangle_pairs_checked": 6,
-                "claimed_score_ignored": true,
-                "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
-              },
-              "eval_time": 138.08694271743298,
-              "seed": 41113,
-              "strict": true,
-              "budget": {
-                "generation_seconds": 150,
-                "verification_seconds": 60,
-                "memory_bytes": 4294967296,
-                "threads": 1
-              },
-              "environment": {
-                "python": "3.13.12",
-                "platform": "linux",
-                "memory_limit_enforced": true,
-                "worker_cpu": 48
-              }
-            },
-            "evidence_state": "Strict replay and independent Sol review passed.",
-            "objective_interval": [
-              "15774897029/10000000000",
-              "15774897029/10000000000"
-            ]
-          }
-        }
-      },
-      "records": {
-        "T083-C01": {
-          "best_own_search": {
-            "value": "[15774897029/10000000000,0]",
-            "objective_value": "15774897029/10000000000",
-            "witness": "data/results.json",
-            "witness_sha256": "c799dc65706e5d05af209820a7f54db27260321c640ff6dc63697d7a14e86485",
-            "parameters": {
-              "triangle_count": 4,
-              "triangle_side": 1,
-              "container": "axis-aligned square with lower-left corner (0,0)",
-              "pose_domain": "dense Q(sqrt(3)) translations and rational unit directions"
-            },
-            "seed": 41113,
-            "verification_status": "certified",
-            "review_status": "reviewed_by_sol",
-            "date_checked": "2026-11-09",
-            "origin_type": "AI-assisted local continuation",
-            "search_metadata": {
-              "method": "Sample orientation sets and solve exact separating-axis disjunctions numerically, then enlarge and verify rational output",
-              "calls": 8976
-            },
-            "generation_record": {
-              "task_id": "T083",
-              "config_id": "T083-C01",
-              "validity": 1.0,
-              "combined_score": 0.9999116103831818,
-              "objective": "[15774897029/10000000000,0]",
-              "verification_status": "certified",
-              "generation_time": 137.81287480518222,
-              "verification_time": 0.2673420235514641,
-              "objective_value": "15774897029/10000000000",
-              "details": {
-                "objective_interval": [
-                  "15774897029/10000000000",
-                  "15774897029/10000000000"
-                ],
-                "exact_side_coefficients": [
-                  "15774897029/10000000000",
-                  "0"
-                ],
-                "triangle_pairs_checked": 6,
-                "claimed_score_ignored": true,
-                "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
-              },
-              "eval_time": 138.08694271743298,
-              "seed": 41113,
-              "strict": true,
-              "budget": {
-                "generation_seconds": 150,
-                "verification_seconds": 60,
-                "memory_bytes": 4294967296,
-                "threads": 1
-              },
-              "environment": {
-                "python": "3.13.12",
-                "platform": "linux",
-                "memory_limit_enforced": true,
-                "worker_cpu": 48
-              }
-            },
-            "evidence_state": "Strict replay and independent Sol review passed.",
-            "objective_interval": [
-              "15774897029/10000000000",
-              "15774897029/10000000000"
-            ]
-          }
-        }
-      }
+    "claimed_score_ignored": true,
+    "damaged_construction_rejected": true,
+    "initial_baseline_human_valid": true,
+    "scope": "Independently reviewed saved construction. No isolated model comparison or public record claim.",
+    "source_note": "Source copies are from main review time; generation manifests retain their original hashes.",
+    "source_archive": "tasks/t005/data/search/rsi_astra_refine/seed29",
+    "archived_source_sha256": {
+      "check.py": "adf339260a512f5e4f8ae5b3f0848b75f6cc9af2a936e044877640b2d7d18201",
+      "search_core.py": "97b4608cdcca0c031abf9cbb801532b0395303415b1ed7e210ae36c0d01b4829",
+      "evaluator.py": "a8c2a7573b50da7b359497f5cabbfbc9d7c65473676cf35ebe4153853cffe620",
+      "evolution.py": "ec66c95112353654c9d4a442cc06f47bfdc7a125ca3db036eb03fef50594dff6",
+      "init_program.py": "0e18fc385bf7f659919a6ba90e892ef46e49f10e636d92c74bcdf06c6b7f96d7",
+      "baseline.py": "03545d604e361c2b33bf95c0adb460478314c1942df5d5bc599cdbd01b8bdf81",
+      "runs/rsi_astra_refine/run.py": "b73435403432a903f4b06721d38db773541bf90ea62eb47611a45024eabd7c17",
+      "runs/rsi_astra_refine/original_triangle_search.py": "c2be2fbbecba168d32ad992681d7db97a6ad653be4e634cc231474d4a22b57b3",
+      "runs/rsi_astra_refine/centroid_refine.py": "50f33e7901ab8c170ff2474ed75e579a6fd06efd865630c734b00f4043a4497a"
     },
-    "task_id_migration": {
-      "from": "T083",
-      "to": "T005",
-      "source_revision": "c9f93552f9ad54f779b1f9cca2e13f39e5ab8d30",
-      "date": "2026-11-17",
-      "note": "Reordered by research direction. Construction bytes and objective are unchanged. Historical source paths and hashes are preserved."
-    }
+    "replay_command": ".venv/bin/python -m mathbench replay T005 tasks/t005/data/results.json"
   },
-  "solution": {
-  "side": "15774897029/10000000000",
-  "triangles": [
-    {
-      "anchor": [
-        "5774272029/10000000000",
-        "572169/10000000000"
-      ],
-      "direction": [
-        "1",
-        "0"
-      ]
-    },
-    {
-      "anchor": [
-        "15774324861/10000000000",
-        "5774272029/10000000000"
-      ],
-      "direction": [
-        "0",
-        "1"
-      ]
-    },
-    {
-      "anchor": [
-        "8001/16000",
-        "7114070823/10000000000"
-      ],
-      "direction": [
-        "8264250486833820965/16528500973667640493",
-        "14314101729672005268/16528500973667640493"
-      ]
-    },
-    {
-      "anchor": [
-        "572169/10000000000",
-        "1/16000"
-      ],
-      "direction": [
-        "1730653868210805429/1998386953371151229",
-        "999193476685575580/1998386953371151229"
-      ]
-    }
-  ],
-  "search_metadata": {
-    "method": "Sample orientation sets and solve exact separating-axis disjunctions numerically, then enlarge and verify rational output",
-    "calls": 8976
-  }
-}
-
+  "solution": {"side": ["25935425981804307876213082421/24073346174881156300800000000", "505557526372088/1751302643650611"], "triangles": [{"anchor": [["327452556677982711000910609749538483307039/1477088512689479741201454902489907200000000", "86399545570441721808882925009/232251556131590819085039960102"], ["-291883773941775/1167535095767074", "252778763186044/583767547883537"]], "direction": ["-505557526372088/583767547883537", "291883773941775/583767547883537"]}, {"anchor": [["2158199760237599900386746733/27901645111876281958400000000", "57424611447841/198924689265123"], ["-534708604935877010893881553/2530268285800913305600000000", "427347504860639/3502605287301222"]], "direction": ["1", "0"]}, {"anchor": [["-16577057438760/66308229755041", "57424611447841/132616459510082"], ["88526781286744848305022477959358723378963/248906752996226142832549672937062400000000", "23845476440921139061670001488/116125778065795409542519980051"]], "direction": ["33154114877520/66308229755041", "57424611447841/66308229755041"]}, {"anchor": [["25097436922604634050870023273/31822274878106920550400000000", "60385817550241/132616459510082"], ["1862079806923151575413082421/24073346174881156300800000000", "505557526372088/1751302643650611"]], "direction": ["0", "1"]}], "search_metadata": {"method": "exact centroid contraction of own campaign candidate", "seed": 29, "input_seed": 29, "requested_expansion": "1.000000001", "requested_expansion_valid": true, "selected_centroid_scale": "8796005062157483/8796093022208000", "candidates_tested": 50, "valid_candidates": 23, "iteration_limit": 50, "search_cutoff_seconds": 20, "elapsed_seconds": 0.1794038787484169, "comparison_data_read": false}}
 }

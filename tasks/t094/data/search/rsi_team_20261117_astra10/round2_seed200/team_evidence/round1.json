@@ -1,0 +1,58 @@
+{
+  "round": 1,
+  "status": "exchange_complete_round2_started",
+  "scores": {
+    "A": [
+      3861,
+      3861
+    ],
+    "B": [
+      3861,
+      3861
+    ],
+    "C": [
+      3861,
+      3861
+    ]
+  },
+  "shared_evidence": {
+    "A": "Critical-job weights and ejection-chain implementation; chains explored about 39-42 states.",
+    "B": "Eight strictly checked distinct 3861 permutations; shared distance matrix.",
+    "C": "High-destruction epochs had worse current solutions and lower throughput; observational comparison, not an ablation."
+  },
+  "elite_manifest": "tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/manifest.json",
+  "next_round": {
+    "A": {
+      "start": "elite_00_3861.json",
+      "changes": [
+        "Use B elite",
+        "Limit accepted degradation to best+30",
+        "Allow chain intermediates up to +48"
+      ],
+      "second_start": "elite_01_3861.json",
+      "reason": "Main exact critical-path audit found 69 critical operations in elite01 versus 227 in elite00."
+    },
+    "B": {
+      "changes": [
+        "Add accepted-makespan cap best+30; keep other algorithm controls fixed.",
+        "Use a more distant 3870 own-search second seed construction."
+      ]
+    },
+    "C": {
+      "start": "elite_07_3861.json",
+      "changes": [
+        "Use B elite",
+        "Use A critical-job weights",
+        "Max destruction 8 or 9",
+        "Accepted degradation at most best+25",
+        "Temperature at most 4"
+      ]
+    }
+  },
+  "search_seconds_per_seed": 120,
+  "seeds_per_agent": 2,
+  "interim_exchange": "After first seed, immediately share any strict improvement.",
+  "stop_target": 3860,
+  "attribution": "Combined changes are exploratory; no single-component causal claim.",
+  "critical_structure_audit": "critical_diversity.json"
+}

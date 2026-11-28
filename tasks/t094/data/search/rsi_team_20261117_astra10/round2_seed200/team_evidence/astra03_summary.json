@@ -1,0 +1,443 @@
+{
+  "task_id": "T094",
+  "config_id": "T094-C01",
+  "status": "pending_main_review",
+  "known": 3846,
+  "old": 3861,
+  "new": 3858,
+  "target": 3860,
+  "target_met": true,
+  "best_directory": "tasks/t094/runs/rsi_team_20261117_astra03/round2_seed7201",
+  "replay_command": "taskset -c 1 .venv/bin/python -m mathbench replay T094 tasks/t094/runs/rsi_team_20261117_astra03/round2_seed7201/solution.json --config T094-C01",
+  "strict_program_evaluations": 4,
+  "strict_program_evaluations_passed": 4,
+  "strict_final_replays": 4,
+  "additional_live_strict_replays": 1,
+  "requested_search_seconds": 360,
+  "measured_program_generation_seconds": 369.7662059850991,
+  "all_independent_checks_pass": true,
+  "all_score_tamper_checks_pass": true,
+  "all_duplicate_checks_pass": true,
+  "all_replays_match": true,
+  "all_source_hashes_match": true,
+  "team_best_reported": 3854,
+  "team_best_reported_source": "C round2_seed200 and root message; final team acceptance belongs to root.",
+  "exchange_chain": [
+    "Round 1: A used critical-operation weights, nonadjacent removals, regret repair, and ejection chains. Both 60-second runs retained 3861.",
+    "B supplied eight distinct elites. Each had a strictly checked makespan of 3861. The main agent assigned elite00 to A seed 7201 and elite01 to seed 7202.",
+    "C observed that current solutions could drift far from the best. A then limited current solutions to best + 30.",
+    "A increased the intermediate chain limit from current + 24 to current + 48.",
+    "A seed 7201 improved B elite00 from 3861 to 3858 after 80.672 seconds. Strict replay and an independent completion table confirmed 3858.",
+    "C combined A critical_weights and the first four nonadjacent removals with B elite07 and C controls. C and the main agent reported a strict result of 3854.",
+    "Several inputs and controls changed together. These runs do not identify the separate effect of any one component."
+  ],
+  "stop_note": "A seed 7202 had started before the main agent reported that the target was met. Its authorized 120-second run completed. No further search started.",
+  "attempts": [
+    {
+      "seed": 7101,
+      "directory": "tasks/t094/runs/rsi_team_20261117_astra03/round1_seed7101",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 62.39175055921078,
+        "verification_time": 0.11453483253717422,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 62.50882248580456,
+        "seed": 7101,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 300,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 1
+        }
+      },
+      "audit": {
+        "claimed_scores_ignored": true,
+        "duplicate_rejected": true,
+        "independent_makespan": 3861,
+        "independent_matches": true,
+        "independent_method": "Machine-major full 50x20 completion table; task checker uses job-major rolling completion.",
+        "replay_matches": true
+      },
+      "source_hashes_match": true,
+      "replay_command": "taskset -c 1 .venv/bin/python -m mathbench replay T094 tasks/t094/runs/rsi_team_20261117_astra03/round1_seed7101/solution.json --config T094-C01",
+      "round": 1,
+      "generation_command": "taskset -c 1 .venv/bin/python -m mathbench evaluate T094 tasks/t094/runs/rsi_team_20261117_astra03/round1_seed7101/reproduce.py --strict --seed 7101",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "authorized_start": "tasks/t094/runs/rsi_team_20261117/own_start.json",
+      "search_metadata": {
+        "algorithm": "critical-path scattered regret repair and three-level nonadjacent ejection chains",
+        "seed": 7101,
+        "initial_objective": 3861,
+        "final_objective": 3861,
+        "iterations": 67801,
+        "accepted": 25059,
+        "improvements": 0,
+        "repair_iterations": 58115,
+        "ejection_chains": 9686,
+        "chain_states": 379226,
+        "insertion_positions": 502153934,
+        "local_passes": 156142,
+        "insertion_selftest_cases": 1250,
+        "requested_seconds": 60,
+        "generation_seconds": 60.0002,
+        "history": [
+          [
+            0,
+            3861
+          ]
+        ],
+        "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "source_sha256": "7efd4978e3a86c3fad3ac8adc1fec39acf1658a0f1178da5cf27f1430091f346",
+        "parameters": {
+          "seed": 7101,
+          "seconds": 60,
+          "destroy_min": 5,
+          "destroy_max": 10,
+          "critical_operation_weight": 4,
+          "critical_block_endpoint_weight": 8,
+          "nonadjacent_initial_removals": 4,
+          "regret_rank": 3,
+          "ejection_period": 7,
+          "ejection_depth": 3,
+          "ejection_width": 8,
+          "ejection_job_branches": 4,
+          "ejection_position_branches": 4,
+          "ejection_intermediate_cost_limit": 24,
+          "local_insertion_passes": 3,
+          "temperature_min": 2.0,
+          "temperature_max": 7.0,
+          "archive_size": 16
+        },
+        "progress_log": "",
+        "comparison_assets_read": false
+      }
+    },
+    {
+      "seed": 7102,
+      "directory": "tasks/t094/runs/rsi_team_20261117_astra03/round1_seed7102",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 62.39011735469103,
+        "verification_time": 0.11441656947135925,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 62.506811663508415,
+        "seed": 7102,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 300,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 1
+        }
+      },
+      "audit": {
+        "claimed_scores_ignored": true,
+        "duplicate_rejected": true,
+        "independent_makespan": 3861,
+        "independent_matches": true,
+        "independent_method": "Machine-major full 50x20 completion table; task checker uses job-major rolling completion.",
+        "replay_matches": true
+      },
+      "source_hashes_match": true,
+      "replay_command": "taskset -c 1 .venv/bin/python -m mathbench replay T094 tasks/t094/runs/rsi_team_20261117_astra03/round1_seed7102/solution.json --config T094-C01",
+      "round": 1,
+      "generation_command": "taskset -c 1 .venv/bin/python -m mathbench evaluate T094 tasks/t094/runs/rsi_team_20261117_astra03/round1_seed7102/reproduce.py --strict --seed 7102",
+      "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+      "authorized_start": "tasks/t094/runs/rsi_team_20261117/own_start.json",
+      "search_metadata": {
+        "algorithm": "critical-path scattered regret repair and three-level nonadjacent ejection chains",
+        "seed": 7102,
+        "initial_objective": 3861,
+        "final_objective": 3861,
+        "iterations": 67687,
+        "accepted": 24979,
+        "improvements": 0,
+        "repair_iterations": 58017,
+        "ejection_chains": 9670,
+        "chain_states": 408137,
+        "insertion_positions": 502424366,
+        "local_passes": 156115,
+        "insertion_selftest_cases": 1250,
+        "requested_seconds": 60,
+        "generation_seconds": 60.0004,
+        "history": [
+          [
+            0,
+            3861
+          ]
+        ],
+        "warm_start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+        "source_sha256": "7efd4978e3a86c3fad3ac8adc1fec39acf1658a0f1178da5cf27f1430091f346",
+        "parameters": {
+          "seed": 7102,
+          "seconds": 60,
+          "destroy_min": 5,
+          "destroy_max": 10,
+          "critical_operation_weight": 4,
+          "critical_block_endpoint_weight": 8,
+          "nonadjacent_initial_removals": 4,
+          "regret_rank": 3,
+          "ejection_period": 7,
+          "ejection_depth": 3,
+          "ejection_width": 8,
+          "ejection_job_branches": 4,
+          "ejection_position_branches": 4,
+          "ejection_intermediate_cost_limit": 24,
+          "local_insertion_passes": 3,
+          "temperature_min": 2.0,
+          "temperature_max": 7.0,
+          "archive_size": 16
+        },
+        "progress_log": "",
+        "comparison_assets_read": false
+      }
+    },
+    {
+      "seed": 7201,
+      "directory": "tasks/t094/runs/rsi_team_20261117_astra03/round2_seed7201",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9968895800933126,
+        "objective": 3858,
+        "verification_status": "exact",
+        "generation_time": 122.46873221173882,
+        "verification_time": 0.1666744314134121,
+        "objective_value": 3858,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 122.63830621168017,
+        "seed": 7201,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 300,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 1
+        }
+      },
+      "audit": {
+        "claimed_scores_ignored": true,
+        "duplicate_rejected": true,
+        "independent_makespan": 3858,
+        "independent_matches": true,
+        "independent_method": "Machine-major full 50x20 completion table; task checker uses job-major rolling completion.",
+        "replay_matches": true
+      },
+      "source_hashes_match": true,
+      "round": 2,
+      "replay_command": "taskset -c 1 .venv/bin/python -m mathbench replay T094 tasks/t094/runs/rsi_team_20261117_astra03/round2_seed7201/solution.json --config T094-C01",
+      "generation_command": "taskset -c 1 .venv/bin/python -m mathbench evaluate T094 tasks/t094/runs/rsi_team_20261117_astra03/round2_seed7201/reproduce.py --strict --seed 7201",
+      "warm_start_sha256": "c57733178d7d2c766aea464ca0877f4c6990a31fbbe1036899fb5db396f1f118",
+      "authorized_start": "tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/elite_00_3861.json",
+      "search_metadata": {
+        "algorithm": "critical-path scattered regret repair and three-level nonadjacent ejection chains",
+        "seed": 7201,
+        "initial_objective": 3861,
+        "final_objective": 3858,
+        "iterations": 133200,
+        "accepted": 45295,
+        "improvements": 1,
+        "repair_iterations": 114171,
+        "ejection_chains": 19029,
+        "chain_states": 3273482,
+        "insertion_positions": 996305002,
+        "local_passes": 303807,
+        "insertion_selftest_cases": 1250,
+        "requested_seconds": 120,
+        "generation_seconds": 120,
+        "history": [
+          [
+            0,
+            3861
+          ],
+          [
+            80.672,
+            3858
+          ]
+        ],
+        "warm_start_sha256": "c57733178d7d2c766aea464ca0877f4c6990a31fbbe1036899fb5db396f1f118",
+        "source_sha256": "a2acbe209760ce3ea0cad3467082d2aa5d08dc8546a8c0148a975485d43ac3d4",
+        "parameters": {
+          "seed": 7201,
+          "seconds": 120,
+          "destroy_min": 5,
+          "destroy_max": 10,
+          "critical_operation_weight": 4,
+          "critical_block_endpoint_weight": 8,
+          "nonadjacent_initial_removals": 4,
+          "regret_rank": 3,
+          "ejection_period": 7,
+          "ejection_depth": 3,
+          "ejection_width": 8,
+          "ejection_job_branches": 4,
+          "ejection_position_branches": 4,
+          "ejection_intermediate_cost_limit": 48,
+          "current_best_gap_limit": 30,
+          "local_insertion_passes": 3,
+          "temperature_min": 2.0,
+          "temperature_max": 7.0,
+          "archive_size": 16
+        },
+        "progress_log": "80.672 best 3858\n",
+        "comparison_assets_read": false
+      }
+    },
+    {
+      "seed": 7202,
+      "directory": "tasks/t094/runs/rsi_team_20261117_astra03/round2_seed7202",
+      "result": {
+        "task_id": "T094",
+        "config_id": "T094-C01",
+        "validity": 1.0,
+        "combined_score": 0.9961149961149961,
+        "objective": 3861,
+        "verification_status": "exact",
+        "generation_time": 122.51560585945845,
+        "verification_time": 0.11453639715909958,
+        "objective_value": 3861,
+        "details": {
+          "instance": "Ta051",
+          "jobs": 50,
+          "machines": 20,
+          "schedule_type": "permutation",
+          "all_operations_recomputed": true,
+          "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 122.63228771463037,
+        "seed": 7202,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 300,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 1
+        }
+      },
+      "audit": {
+        "claimed_scores_ignored": true,
+        "duplicate_rejected": true,
+        "independent_makespan": 3861,
+        "independent_matches": true,
+        "independent_method": "Machine-major full 50x20 completion table; task checker uses job-major rolling completion.",
+        "replay_matches": true
+      },
+      "source_hashes_match": true,
+      "round": 2,
+      "replay_command": "taskset -c 1 .venv/bin/python -m mathbench replay T094 tasks/t094/runs/rsi_team_20261117_astra03/round2_seed7202/solution.json --config T094-C01",
+      "generation_command": "taskset -c 1 .venv/bin/python -m mathbench evaluate T094 tasks/t094/runs/rsi_team_20261117_astra03/round2_seed7202/reproduce.py --strict --seed 7202",
+      "warm_start_sha256": "2706466e58870c1ad8fe657f6a29e1aaa6484e0c387925b097df1d96f05a6d09",
+      "authorized_start": "tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/elite_01_3861.json",
+      "search_metadata": {
+        "algorithm": "critical-path scattered regret repair and three-level nonadjacent ejection chains",
+        "seed": 7202,
+        "initial_objective": 3861,
+        "final_objective": 3861,
+        "iterations": 132973,
+        "accepted": 45801,
+        "improvements": 0,
+        "repair_iterations": 113976,
+        "ejection_chains": 18997,
+        "chain_states": 3274661,
+        "insertion_positions": 993499330,
+        "local_passes": 302882,
+        "insertion_selftest_cases": 1250,
+        "requested_seconds": 120,
+        "generation_seconds": 120,
+        "history": [
+          [
+            0,
+            3861
+          ]
+        ],
+        "warm_start_sha256": "2706466e58870c1ad8fe657f6a29e1aaa6484e0c387925b097df1d96f05a6d09",
+        "source_sha256": "a2acbe209760ce3ea0cad3467082d2aa5d08dc8546a8c0148a975485d43ac3d4",
+        "parameters": {
+          "seed": 7202,
+          "seconds": 120,
+          "destroy_min": 5,
+          "destroy_max": 10,
+          "critical_operation_weight": 4,
+          "critical_block_endpoint_weight": 8,
+          "nonadjacent_initial_removals": 4,
+          "regret_rank": 3,
+          "ejection_period": 7,
+          "ejection_depth": 3,
+          "ejection_width": 8,
+          "ejection_job_branches": 4,
+          "ejection_position_branches": 4,
+          "ejection_intermediate_cost_limit": 48,
+          "current_best_gap_limit": 30,
+          "local_insertion_passes": 3,
+          "temperature_min": 2.0,
+          "temperature_max": 7.0,
+          "archive_size": 16
+        },
+        "progress_log": "",
+        "comparison_assets_read": false
+      }
+    }
+  ]
+}

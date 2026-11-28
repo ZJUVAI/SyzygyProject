@@ -1,0 +1,23 @@
+{
+  "scope": "AI-assisted exploratory search; pending Sol review; no record claim",
+  "command": [
+    "tasks/t011/runs/rsi_astra/driver.py",
+    "coverage",
+    "--seconds",
+    "5"
+  ],
+  "python": "3.13.12 (main, Mar 10 2026, 18:17:38) [Clang 21.1.4 ]",
+  "platform": "Linux-3.10.0-1160.el7.x86_64-x86_64-with-glibc2.31",
+  "controls": {
+    "MATHBENCH_SEARCH_SECONDS": "5.0",
+    "MATHBENCH_EVOLUTION_SECONDS": "5.0"
+  },
+  "reference_input": false,
+  "warm_start_input": false,
+  "source_sha256": {
+    "tasks/t015/baseline.py": "1b53f527ec1f0a9531c93bb5c723118b68fc6f42a2101811551705432fb23a71",
+    "tasks/t015/init_program.py": "01ad84f3a6db9338c9fbe1688063949fdeddeb0af3c5067751b304ccc5c14f7e",
+    "tasks/t015/evolution.py": "5354dad4d2bdc6c0103cabeb38b380f419c23d882c317553d69a44b622109ffe"
+  },
+  "limitations": "Local resource limits are not filesystem security isolation. Time cutoffs can change the result across machines. Replay the saved witness for an exact result."
+}

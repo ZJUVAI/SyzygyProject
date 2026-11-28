@@ -1,0 +1,14 @@
+{
+  "task_id": "T094",
+  "old_program": 3861,
+  "known_best": 3846,
+  "human_baseline": 3846,
+  "stop_rule": "Strictly improve frozen old program OR reproduced human baseline after main review. For this task target <=3860.",
+  "round_protocol": "Three distinct approaches; synchronize after two 60-second seeds; exchange code, witnesses and failures; adapt and run a second round. Repeat until reviewed improvement.",
+  "start_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+  "classification": "ai_assisted_local_continuation",
+  "generation_limit_seconds": 300,
+  "verification_limit_seconds": 60,
+  "memory_bytes": 4294967296,
+  "threads_per_attempt": 1
+}

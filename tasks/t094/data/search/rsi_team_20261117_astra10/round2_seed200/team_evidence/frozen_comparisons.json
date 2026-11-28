@@ -1,0 +1,74 @@
+{
+  "old_program": {
+    "task_id": "T094",
+    "config_id": "T094-C01",
+    "validity": 1.0,
+    "combined_score": 0.9961149961149961,
+    "objective": 3861,
+    "verification_status": "exact",
+    "generation_time": 0.11440896615386009,
+    "verification_time": 0.11446341127157211,
+    "objective_value": 3861,
+    "details": {
+      "instance": "Ta051",
+      "jobs": 50,
+      "machines": 20,
+      "schedule_type": "permutation",
+      "all_operations_recomputed": true,
+      "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+      "claimed_objective_ignored": true
+    },
+    "eval_time": 0.2311962954699993,
+    "seed": 0,
+    "strict": true,
+    "budget": {
+      "generation_seconds": 300,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "threads": 1
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "linux",
+      "memory_limit_enforced": true,
+      "worker_cpu": 0
+    }
+  },
+  "human_baseline": {
+    "task_id": "T094",
+    "config_id": "T094-C01",
+    "validity": 1.0,
+    "combined_score": 1.0,
+    "objective": 3846,
+    "verification_status": "exact",
+    "generation_time": 0.11432016640901566,
+    "verification_time": 0.11437417939305305,
+    "objective_value": 3846,
+    "details": {
+      "instance": "Ta051",
+      "jobs": 50,
+      "machines": 20,
+      "schedule_type": "permutation",
+      "all_operations_recomputed": true,
+      "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+      "claimed_objective_ignored": true
+    },
+    "eval_time": 0.23104456067085266,
+    "seed": 0,
+    "strict": true,
+    "budget": {
+      "generation_seconds": 300,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "threads": 1
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "linux",
+      "memory_limit_enforced": true,
+      "worker_cpu": 0
+    }
+  },
+  "stop_target": 3860,
+  "scope": "Comparisons for main reviewer only; search agents receive no human construction."
+}

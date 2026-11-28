@@ -1,0 +1,92 @@
+{
+  "status": "pending_sol_review",
+  "scope": "Route B only; team review remains with root",
+  "frozen_old": 3861,
+  "human_public": 3846,
+  "route_b_best": 3861,
+  "team_reported_best": 3854,
+  "team_reported_route_a": 3858,
+  "team_stop_threshold": 3860,
+  "route_b_attempts": [
+    {
+      "round": 1,
+      "name": "smoke",
+      "seed": 99,
+      "objective": 3861,
+      "search_seconds": 1,
+      "generation_seconds": 1.165717363357544,
+      "iterations": 1181,
+      "path_relinks": 75,
+      "drift_rejections": null,
+      "witness": "tasks/t094/runs/rsi_team_20261117_astra05/smoke/solution.json"
+    },
+    {
+      "round": 1,
+      "name": "seed0",
+      "seed": 0,
+      "objective": 3861,
+      "search_seconds": 60,
+      "generation_seconds": 60.14309460669756,
+      "iterations": 77164,
+      "path_relinks": 4824,
+      "drift_rejections": null,
+      "witness": "tasks/t094/runs/rsi_team_20261117_astra05/seed0/solution.json"
+    },
+    {
+      "round": 1,
+      "name": "seed1",
+      "seed": 1,
+      "objective": 3861,
+      "search_seconds": 60,
+      "generation_seconds": 60.139510337263346,
+      "iterations": 79345,
+      "path_relinks": 4961,
+      "drift_rejections": null,
+      "witness": "tasks/t094/runs/rsi_team_20261117_astra05/seed1/solution.json"
+    },
+    {
+      "round": 2,
+      "name": "seed20",
+      "seed": 20,
+      "objective": 3861,
+      "search_seconds": 120,
+      "generation_seconds": 120.15712873637676,
+      "iterations": 165666,
+      "path_relinks": 10355,
+      "drift_rejections": 104029,
+      "witness": "tasks/t094/runs/rsi_team_20261117_astra05/round2_seed20/solution.json"
+    },
+    {
+      "round": 2,
+      "name": "seed21",
+      "seed": 21,
+      "objective": 3861,
+      "search_seconds": 120,
+      "generation_seconds": 120.15970686078072,
+      "iterations": 159793,
+      "path_relinks": 9989,
+      "drift_rejections": 101398,
+      "witness": "tasks/t094/runs/rsi_team_20261117_astra05/round2_seed21/solution.json"
+    }
+  ],
+  "route_b_generation_seconds": 361.7651579044759,
+  "route_b_strict_generations": 5,
+  "route_b_strict_best_replays": 2,
+  "exported_elite_strict_replays": 8,
+  "round1_audit": {
+    "independent_makespan": 3861,
+    "damaged_permutation_rejected": true,
+    "declared_score_invariant": true,
+    "strict_replay_valid": true
+  },
+  "round2_audit": {
+    "independent_makespan": 3861,
+    "damaged_permutation_rejected": true,
+    "declared_score_invariant": true,
+    "strict_replay_valid": true
+  },
+  "shared_elites": "elite_candidates/manifest.json",
+  "exchange_record": "exchange_log.json",
+  "cooperation": "Route A used elite00 and reported 3858. Route C used elite07 and reported 3854. These were combination runs; no single-component attribution is established.",
+  "stop": "Completed seed21, which had already started when root announced the team stopping threshold was met. No further search was started."
+}

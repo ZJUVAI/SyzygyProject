@@ -1,0 +1,200 @@
+{
+  "reviewer": "Sol main agent",
+  "status": "reviewed_by_sol",
+  "date": "2026-11-17T14:49:31.657109+00:00",
+  "classification": "ai_assisted_local_continuation",
+  "generation_record": {
+    "algorithm": "complete insertion descent, double-job block insertion, beam reconstruction and elite path relinking",
+    "seed": 201,
+    "initial_objective": 3861,
+    "final_objective": 3861,
+    "iterations": 8126,
+    "accepted": 2392,
+    "improvements": 0,
+    "insertion_positions": 102867772,
+    "pair_insertion_trials": 902600,
+    "beam_states": 0,
+    "path_relinks": 203,
+    "elite_count": 12,
+    "generation_seconds": 10.0001,
+    "hyperparameters": {
+      "strategy": 0,
+      "destroy": 4,
+      "width": 1,
+      "branch": 1,
+      "temperature": 3,
+      "passes": 4,
+      "pair_moves": 20,
+      "relink_period": 40
+    },
+    "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/ablation_full_seed201/warm_start.json",
+    "comparison_assets_read": false
+  },
+  "search_agent": "GPT-6 Astra, max reasoning",
+  "source_result": "tasks/t094/runs/rsi_sota_20261117_astra10/ablation_full_seed201/result.json",
+  "witness_sha256": "703ddfad889ff1e0748bbb4133740cd5bcee5726b8db7ef02f5a92bc6ae95dfd",
+  "seed": 201,
+  "budget": {
+    "generation_seconds": 30,
+    "verification_seconds": 60,
+    "memory_bytes": 4294967296,
+    "threads": 1
+  },
+  "environment": {
+    "python": "3.13.12",
+    "platform": "linux",
+    "memory_limit_enforced": true,
+    "worker_cpu": 3
+  },
+  "independent_quantity": {
+    "makespan": 3861,
+    "operations": 1000
+  },
+  "claimed_score_ignored": true,
+  "damaged_construction_rejected": true,
+  "initial_baseline_human_valid": true,
+  "scope": "Independently reviewed saved construction. No isolated model comparison or public record claim.",
+  "source_note": "Generation evidence and program copies remain in the task-local RSI run directory.",
+  "strict_replay": {
+    "task_id": "T094",
+    "config_id": "T094-C01",
+    "validity": 1.0,
+    "combined_score": 0.9961149961149961,
+    "objective": 3861,
+    "verification_status": "exact",
+    "generation_time": 0.11439245194196701,
+    "verification_time": 0.11447779089212418,
+    "objective_value": 3861,
+    "details": {
+      "instance": "Ta051",
+      "jobs": 50,
+      "machines": 20,
+      "schedule_type": "permutation",
+      "all_operations_recomputed": true,
+      "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+      "claimed_objective_ignored": true
+    },
+    "eval_time": 0.23144981637597084,
+    "seed": 0,
+    "strict": true,
+    "budget": {
+      "generation_seconds": 300,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "threads": 1
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "linux",
+      "memory_limit_enforced": true,
+      "worker_cpu": 0
+    }
+  },
+  "controls": {
+    "init_program": {
+      "task_id": "T094",
+      "config_id": "T094-C01",
+      "validity": 1.0,
+      "combined_score": 0.7550058892815077,
+      "objective": 5094,
+      "verification_status": "exact",
+      "generation_time": 0.1143830269575119,
+      "verification_time": 0.11514026671648026,
+      "objective_value": 5094,
+      "details": {
+        "instance": "Ta051",
+        "jobs": 50,
+        "machines": 20,
+        "schedule_type": "permutation",
+        "all_operations_recomputed": true,
+        "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+        "claimed_objective_ignored": true
+      },
+      "eval_time": 0.23272236436605453,
+      "seed": 0,
+      "strict": true,
+      "budget": {
+        "generation_seconds": 300,
+        "verification_seconds": 60,
+        "memory_bytes": 4294967296,
+        "threads": 1
+      },
+      "environment": {
+        "python": "3.13.12",
+        "platform": "linux",
+        "memory_limit_enforced": true,
+        "worker_cpu": 0
+      }
+    },
+    "baseline": {
+      "task_id": "T094",
+      "config_id": "T094-C01",
+      "validity": 1.0,
+      "combined_score": 0.9431093673369298,
+      "objective": 4078,
+      "verification_status": "exact",
+      "generation_time": 0.4148748256266117,
+      "verification_time": 0.11454766616225243,
+      "objective_value": 4078,
+      "details": {
+        "instance": "Ta051",
+        "jobs": 50,
+        "machines": 20,
+        "schedule_type": "permutation",
+        "all_operations_recomputed": true,
+        "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+        "claimed_objective_ignored": true
+      },
+      "eval_time": 0.5320133976638317,
+      "seed": 0,
+      "strict": true,
+      "budget": {
+        "generation_seconds": 300,
+        "verification_seconds": 60,
+        "memory_bytes": 4294967296,
+        "threads": 1
+      },
+      "environment": {
+        "python": "3.13.12",
+        "platform": "linux",
+        "memory_limit_enforced": true,
+        "worker_cpu": 0
+      }
+    },
+    "human": {
+      "task_id": "T094",
+      "config_id": "T094-C01",
+      "validity": 1.0,
+      "combined_score": 1.0,
+      "objective": 3846,
+      "verification_status": "exact",
+      "generation_time": 0.11429956927895546,
+      "verification_time": 0.11453932523727417,
+      "objective_value": 3846,
+      "details": {
+        "instance": "Ta051",
+        "jobs": 50,
+        "machines": 20,
+        "schedule_type": "permutation",
+        "all_operations_recomputed": true,
+        "processing_times_source_sha256": "57e114d970f7af11c64a3280068ef2ee1cfc037afd312e30d0d176900df564de",
+        "claimed_objective_ignored": true
+      },
+      "eval_time": 0.23140061274170876,
+      "seed": 0,
+      "strict": true,
+      "budget": {
+        "generation_seconds": 300,
+        "verification_seconds": 60,
+        "memory_bytes": 4294967296,
+        "threads": 1
+      },
+      "environment": {
+        "python": "3.13.12",
+        "platform": "linux",
+        "memory_limit_enforced": true,
+        "worker_cpu": 0
+      }
+    }
+  }
+}

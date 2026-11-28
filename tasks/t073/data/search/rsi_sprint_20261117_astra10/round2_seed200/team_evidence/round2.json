@@ -1,0 +1,19 @@
+{
+  "round": 2,
+  "scores": {
+    "A": 706,
+    "B": 714,
+    "C": 690
+  },
+  "old": 714,
+  "new_reviewed": 690,
+  "known": 578,
+  "endpoint": "met by main-reviewed strict improvement over old program",
+  "findings": {
+    "A": "B diverse 774 elite with longer tabu chains reached 706.",
+    "B": "Pair refinements improved local states but not its 714 incumbent.",
+    "C": "Skew-symmetric 99-bit internal representation plus one inserted bit reached 690, always scored as a full 100-bit sequence."
+  },
+  "next_task": "T097",
+  "attribution": "A combines shared elite and changed chain length; no single-component causal attribution. C tests a new representation proposed during main-agent exchange."
+}

@@ -1,0 +1,47 @@
+{
+  "status": "pending_sol_review",
+  "frozen_old_objective": 3861,
+  "team_threshold": 3860,
+  "round1_observations": {
+    "A": "Two 60-second seeds retained 3861; shared critical-operation weights.",
+    "B": "Two 60-second seeds retained 3861; shared eight distinct 3861 elite permutations with exact replay.",
+    "C": "Two 60-second seeds retained 3861; measured destruction and temperature drift with worse current permutations."
+  },
+  "round2_shared_inputs": {
+    "A": {
+      "source": "tasks/t094/runs/rsi_team_20261117_astra03/search.cpp",
+      "copied_function_sha256": "7c9e805c00173bde09f6ea3712dc0b922e55d9ee8dc74e1181c9cc7473180985",
+      "method": "critical operation slack weights; first four removals are nonadjacent"
+    },
+    "B": {
+      "source": "tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/elite_07_3861.json",
+      "method": "independently replayed distinct 3861 elite; Kendall distance 20 from the initial shared start"
+    },
+    "C": {
+      "source": "round1_diagnostics.json",
+      "method": "destruction cap 9, temperature cap 4, incumbent objective bound best+25, original insertion and pair local kernels"
+    }
+  },
+  "C_observed_strict_result": {
+    "task_id": "T094",
+    "config_id": "T094-C01",
+    "status": "pending_sol_review",
+    "attempt": "round2_seed200",
+    "objective": 3854,
+    "seed": 200,
+    "search_seconds": 120,
+    "solution": "tasks/t094/runs/rsi_team_20261117_astra10/round2_seed200/solution.json",
+    "solution_sha256": "6b79c40e368a95e90cc181f779ae98e2d17a930385fc4123c5d6d17363cda5ad",
+    "warm_start_sha256": "e29625afe033f923eb75686039c37edd27b0d7919b4e3035802324d8689a0454",
+    "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/elite_07_3861.json",
+    "regeneration_command": "taskset -c 3 .venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round2_seed200/reproduce.py",
+    "verification_status": "exact"
+  },
+  "A_peer_reported_strict_result": {
+    "objective": 3858,
+    "path": "tasks/t094/runs/rsi_team_20261117_astra03/round2_seed7201/live_review_3858/result.json",
+    "source": "Peer A and root messages; independent A review belongs to root."
+  },
+  "interpretation": "The successful C run adopted code from A, a distinct self-produced start from B, and C control changes based on its measured drift. A also reported improvement after adopting a B elite and C drift limits. Multiple inputs changed together, so these observations do not isolate a single-factor causal effect.",
+  "current_action": "Finish the already started second seed, then archive and stop without added search."
+}

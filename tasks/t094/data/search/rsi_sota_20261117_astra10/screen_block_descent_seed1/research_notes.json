@@ -1,0 +1,20 @@
+{
+  "status": "pending_sol_review",
+  "objective": "Minimize the exact integer makespan of the fixed Ta051 permutation flow shop.",
+  "search_inputs": "Only public processing times and approved self-produced permutations.",
+  "methods": {
+    "complete_insertion_descent": "Remove one job and test all insertion positions. Repeat full shuffled job passes while the makespan decreases, up to the configured pass limit.",
+    "two_job_block_insertion": "Remove two adjacent jobs. Test all positions with both job orders.",
+    "beam_reconstruction": "After removal, retain several partial permutations after each inserted job. The beam width and number of branches are fixed in each attempt.",
+    "path_relinking": "Try job moves toward another saved low-cost permutation. Keep the best full permutation encountered.",
+    "window_search": "Search permutations of contiguous windows with 6 through 12 jobs. Stop at the stated time limit. A lower bound prunes branches. Only the final construction is submitted."
+  },
+  "window_lower_bound": "For each machine m, F_m is the completion time after the fixed prefix and chosen window jobs. R_m is the processing time of unchosen window jobs on m. Q_m is the fixed suffix path length from m. Every completion is at least F_m + R_m + Q_m. The search takes the maximum over m. This bound is used for local search only; no global optimality claim is made.",
+  "comparison_design": "Screening uses the same 3873 start and paired seeds. Both deep runs use the same best screening construction. The final pair-insertion ablation uses two paired seeds, the same post-search start, and equal 10-second budgets. It changes only pair_moves.",
+  "limitations": [
+    "The two main schemes differ in several settings. Their comparison does not identify the effect of one setting.",
+    "The pair-insertion ablation is local to its shared post-search start. It does not assign the full improvement from 3873 to pair insertion.",
+    "Search uses wall-clock limits. Regeneration can differ with machine speed. The saved construction has an exact replay.",
+    "The main agent owns the public-result source review and any claim about a record."
+  ]
+}

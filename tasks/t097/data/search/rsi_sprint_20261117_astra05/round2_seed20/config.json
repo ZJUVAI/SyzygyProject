@@ -1,0 +1,13 @@
+{
+  "id": "T097-C01",
+  "parameters": {
+    "instance": "X-n1001-k43",
+    "customers": 1000,
+    "depot_node_id": 1,
+    "vehicle_capacity": 131,
+    "distance": "TSPLIB EUC_2D nearest-integer rounding",
+    "route_count": "unrestricted; k43 is part of the instance name, not a fleet-size constraint"
+  },
+  "direction": "minimize",
+  "human_reference": 77398
+}

@@ -1,0 +1,48 @@
+{
+  "task_id": "T073",
+  "route": "C",
+  "status": "pending_sol_review",
+  "round1_objectives": [
+    714,
+    714
+  ],
+  "round2_objectives": [
+    690
+  ],
+  "best": {
+    "task_id": "T073",
+    "config_id": "T073-C01",
+    "status": "pending_sol_review",
+    "old_objective": 714,
+    "objective": 690,
+    "independent_objective": 690,
+    "attempt": "round2_seed200",
+    "seed": 200,
+    "search_seconds": 120,
+    "actual_search_seconds": 66.3158,
+    "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t073/runs/rsi_sprint_20261117_astra10/round2_seed200/solution.json",
+    "solution_sha256": "9aa2d4083e7cd26d3d8676e95aa027b75eacd90db4e672418090a757935c1d1f",
+    "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t073/runs/rsi_sprint_20261117_astra10/round2_seed200/warm_start.json",
+    "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t073/runs/rsi_sprint_20261117/own_start.json",
+    "warm_start_sha256": "d5b8e1b9cf12ba69e64f9b25c4f13eb0e4aa2307168c23f03c04a565e533fb0e",
+    "regeneration_command": "taskset -c 3 .venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t073/runs/rsi_sprint_20261117_astra10/round2_seed200/reproduce.py",
+    "replay_command": "taskset -c 3 .venv/bin/python -m mathbench replay T073 /C20545/home/zhuminfeng/SyzygyProject/tasks/t073/runs/rsi_sprint_20261117_astra10/round2_seed200/solution.json --output /C20545/home/zhuminfeng/SyzygyProject/tasks/t073/runs/rsi_sprint_20261117_astra10/round2_seed200/repeat_replay",
+    "strict_replay_valid": true,
+    "claimed_score_invariance": true,
+    "broken_rejected": true,
+    "independent_structure_check": {
+      "method": "Remove each possible inserted position and check all 49 mirror equalities of the 99-sign core",
+      "valid_zero_based_inserted_positions": [
+        99
+      ]
+    },
+    "no_public_record_claim": true
+  },
+  "main_supplied_public_human_comparison": 578,
+  "attempts": 3,
+  "invalid_attempts": [],
+  "method_progression": "Round 1 used exact 11-position Gray-code fragment repair and integer tabu. Root suggested a different search representation after all three routes retained 714. Round 2 used random skew-symmetric 99-sign cores with an inserted sign and mirror-pair tabu, always scored on all 100 signs.",
+  "collaboration": "C shared failed fragment-repair results with A and B at the first checkpoint. Root proposed the new representation. The strict 690 result was shared immediately with root, A, and B. A/B sources or human witnesses were not used in the new representation.",
+  "interpretation": "This is an improvement over the frozen own program. It does not exceed the supplied 578 comparison. No formal task parameter or evaluator changed.",
+  "checkpoint": "Second exchange complete; search stopped and evidence sealed."
+}

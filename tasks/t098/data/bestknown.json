@@ -168,7 +168,14 @@
         "source": "MaxSAT Evaluation 2026 benchmark-metadata.csv and meta.db"
       },
       "ai_provenance": "unknown; official files do not state whether AI assisted the BouMS solver or this run",
-      "survey_scope_note": "Pinned to the official 2026 evaluation record and complete collection. The exact assignment was extracted from the indexed ANYTIME-UW/60/BouMS log, whose official completion record says cost 62 VERIFIED. No optimality proof is given. The 360 value is the frozen traditional-method baseline and is not asserted to be the strongest human-produced result for this instance."
+      "survey_scope_note": "Pinned to the official 2026 evaluation record and complete collection. The exact assignment was extracted from the indexed ANYTIME-UW/60/BouMS log, whose official completion record says cost 62 VERIFIED. No optimality proof is given. The 360 value is the frozen traditional-method baseline and is not asserted to be the strongest human-produced result for this instance.",
+      "reporting_comparison": {
+        "human_best_value": null,
+        "human_best_status": "not_established_for_this_configuration",
+        "note": "The DPLL value is a weak baseline; attribution of the stronger public solver result is unspecified.",
+        "reviewed_at": "2026-11-17",
+        "scope": "Source-role audit of the existing archive; no change to the frozen normalization baseline."
+      }
     }
   },
   "review_status": "accepted_by_sol",

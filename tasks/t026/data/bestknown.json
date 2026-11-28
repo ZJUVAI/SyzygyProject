@@ -127,7 +127,14 @@
         "claimed_score_ignored": true
       },
       "lower_bound_status": "No instance-specific proof that 19 is optimal was found in the cited sources.",
-      "source_review": "SoCG 2025 paper, software artifact and public source instance checked 2026-11-06. Review limited to cited sources."
+      "source_review": "SoCG 2025 paper, software artifact and public source instance checked 2026-11-06. Review limited to cited sources.",
+      "reporting_comparison": {
+        "human_best_value": null,
+        "human_best_status": "not_established_for_this_configuration",
+        "note": "The archive stores a reconstructed grid method, not a same-instance human record.",
+        "reviewed_at": "2026-11-17",
+        "scope": "Source-role audit of the existing archive; no change to the frozen normalization baseline."
+      }
     }
   },
   "snapshot_date": "2026-11-06",

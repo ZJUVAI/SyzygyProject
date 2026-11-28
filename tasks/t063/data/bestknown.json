@@ -191,6 +191,13 @@
       "review_status": "accepted_by_sol",
       "parameters": {
         "N": 212
+      },
+      "reporting_comparison": {
+        "human_best_value": null,
+        "human_best_status": "not_established_for_this_configuration",
+        "note": "The classical construction has size 32; the public size-43 result has disclosed system-level AI assistance and unclear witness-specific attribution.",
+        "reviewed_at": "2026-11-17",
+        "scope": "Source-role audit of the existing archive; no change to the frozen normalization baseline."
       }
     }
   },

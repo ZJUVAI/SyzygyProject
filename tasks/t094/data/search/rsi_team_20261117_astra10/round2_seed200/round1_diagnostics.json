@@ -1,0 +1,44 @@
+{
+  "status": "pending_sol_review",
+  "observations": [
+    {
+      "seed": 0,
+      "groups": {
+        "destroy_3_to_9": {
+          "epochs": 15,
+          "mean_current": 3883.5333333333333,
+          "mean_iterations_per_second": 873.5686,
+          "mean_accept_rate": 0.32675977333333334,
+          "max_current": 3940
+        },
+        "destroy_11_to_15": {
+          "epochs": 64,
+          "mean_current": 3940.359375,
+          "mean_iterations_per_second": 623.5892968750001,
+          "mean_accept_rate": 0.1571469,
+          "max_current": 3985
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "groups": {
+        "destroy_3_to_9": {
+          "epochs": 15,
+          "mean_current": 3878.6,
+          "mean_iterations_per_second": 873.8371333333333,
+          "mean_accept_rate": 0.31768946,
+          "max_current": 3942
+        },
+        "destroy_11_to_15": {
+          "epochs": 64,
+          "mean_current": 3937.875,
+          "mean_iterations_per_second": 619.97903125,
+          "mean_accept_rate": 0.151738959375,
+          "max_current": 3998
+        }
+      }
+    }
+  ],
+  "limitation": "These groups also differ in elapsed time, temperature, and restart state. They do not isolate the effect of destruction size."
+}

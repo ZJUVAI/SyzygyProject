@@ -1,0 +1,31 @@
+{
+  "round": 1,
+  "scores": {
+    "A": [
+      714,
+      714
+    ],
+    "B": [
+      714,
+      714
+    ],
+    "C": [
+      714,
+      714
+    ]
+  },
+  "findings": {
+    "A": "~412k flips/s with full two-bit neighborhood scans; no better basin.",
+    "B": "Symmetry-distinct elites 774 and 782 with distances 45 and 43 from the 714 start; weaker objective but diverse.",
+    "C": "11-bit Gray-code local repairs improve local states, not the global 714 incumbent."
+  },
+  "next": {
+    "A": "B diverse elite + longer or changed tabu chain with A pair moves; retain 714 incumbent.",
+    "B": "Combine A pair intensification with the elite pipeline.",
+    "C": "New internal representation: skew-symmetric 99-bit sequence plus one inserted bit, scored strictly as length 100."
+  },
+  "budget": "One 120-second combination run per agent; stop by 15:33:30 UTC.",
+  "next_task": "T097",
+  "target": 710,
+  "scope": "No formal task parameter or checker changes."
+}

@@ -1,0 +1,191 @@
+{
+  "reviewer": "Sol main agent",
+  "status": "reviewed_by_sol",
+  "date": "2026-11-17T14:00:22.321658+00:00",
+  "classification": "ai_assisted_local_search",
+  "search_agent": "GPT-6 Astra, max reasoning",
+  "source_result": "tasks/t005/runs/rsi_astra/triangle_seed17/result.json",
+  "witness_sha256": "b53d88fa06eb6762777eb3c8a3143aadcfb75791399b46cae663143a19c57c3d",
+  "seed": 17,
+  "budget": {
+    "generation_seconds": 45,
+    "verification_seconds": 60,
+    "memory_bytes": 4294967296,
+    "threads": 1
+  },
+  "environment": {
+    "python": "3.13.12",
+    "platform": "linux",
+    "memory_limit_enforced": true,
+    "worker_cpu": 0
+  },
+  "independent_quantity": {
+    "exact_side": "694787978905731465831399967*sqrt(3)/8337455746867146147490700655 + 18471430051252231890804511043/12889837702404976685356933440",
+    "unit_sides_checked": 12,
+    "pairs_checked": 6,
+    "method": "SymPy algebraic expressions; exact polygon clipping and intersection area, independent of formal ordered-field separating axes"
+  },
+  "claimed_score_ignored": true,
+  "damaged_construction_rejected": true,
+  "initial_baseline_human_valid": true,
+  "scope": "Independently reviewed saved construction. No isolated model comparison or public record claim.",
+  "source_note": "Generation evidence and program copies remain in the task-local RSI run directory.",
+  "strict_replay": {
+    "task_id": "T005",
+    "config_id": "T005-C01",
+    "validity": 1.0,
+    "combined_score": 0.9999936602942291,
+    "objective": "[18471430051252231890804511043/12889837702404976685356933440,694787978905731465831399967/8337455746867146147490700655]",
+    "verification_status": "certified",
+    "generation_time": 0.23546916246414185,
+    "verification_time": 0.2777278386056423,
+    "objective_value": "3320238930024595398464433445650106182318199631092151821558389330657397569413282736517369491926261019358819567/2104933790256030905685243208867252780050000000000000000000000000000000000000000000000000000000000000000000000",
+    "details": {
+      "objective_interval": [
+        "106498229830977588252632770898210953017753573072767133899042676643727846003446892266287835074789583749562109/67516744215759481880470065190081692945000000000000000000000000000000000000000000000000000000000000000000000",
+        "3320238930024595398464433445650106182318199631092151821558389330657397569413282736517369491926261019358819567/2104933790256030905685243208867252780050000000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "exact_side_coefficients": [
+        "18471430051252231890804511043/12889837702404976685356933440",
+        "694787978905731465831399967/8337455746867146147490700655"
+      ],
+      "triangle_pairs_checked": 6,
+      "claimed_score_ignored": true,
+      "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+    },
+    "eval_time": 0.5162303410470486,
+    "seed": 0,
+    "strict": true,
+    "budget": {
+      "generation_seconds": 300,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "threads": 1
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "linux",
+      "memory_limit_enforced": true,
+      "worker_cpu": 4
+    }
+  },
+  "controls": {
+    "init_program": {
+      "task_id": "T005",
+      "config_id": "T005-C01",
+      "validity": 1.0,
+      "combined_score": 0.788675134594813,
+      "objective": "[2,0]",
+      "verification_status": "certified",
+      "generation_time": 0.23539317399263382,
+      "verification_time": 0.27749424427747726,
+      "objective_value": "2",
+      "details": {
+        "objective_interval": [
+          "2",
+          "2"
+        ],
+        "exact_side_coefficients": [
+          "2",
+          "0"
+        ],
+        "triangle_pairs_checked": 6,
+        "claimed_score_ignored": true,
+        "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+      },
+      "eval_time": 0.5154877863824368,
+      "seed": 0,
+      "strict": true,
+      "budget": {
+        "generation_seconds": 300,
+        "verification_seconds": 60,
+        "memory_bytes": 4294967296,
+        "threads": 1
+      },
+      "environment": {
+        "python": "3.13.12",
+        "platform": "linux",
+        "memory_limit_enforced": true,
+        "worker_cpu": 4
+      }
+    },
+    "baseline": {
+      "task_id": "T005",
+      "config_id": "T005-C01",
+      "validity": 1.0,
+      "combined_score": 0.788675134594813,
+      "objective": "[2,0]",
+      "verification_status": "certified",
+      "generation_time": 0.48616598546504974,
+      "verification_time": 0.2776273488998413,
+      "objective_value": "2",
+      "details": {
+        "objective_interval": [
+          "2",
+          "2"
+        ],
+        "exact_side_coefficients": [
+          "2",
+          "0"
+        ],
+        "triangle_pairs_checked": 6,
+        "claimed_score_ignored": true,
+        "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+      },
+      "eval_time": 0.7662681452929974,
+      "seed": 0,
+      "strict": true,
+      "budget": {
+        "generation_seconds": 300,
+        "verification_seconds": 60,
+        "memory_bytes": 4294967296,
+        "threads": 1
+      },
+      "environment": {
+        "python": "3.13.12",
+        "platform": "linux",
+        "memory_limit_enforced": true,
+        "worker_cpu": 4
+      }
+    },
+    "human": {
+      "task_id": "T005",
+      "config_id": "T005-C01",
+      "validity": 1.0,
+      "combined_score": 1.0000000000000002,
+      "objective": "[1,1/3]",
+      "verification_status": "certified",
+      "generation_time": 0.1689680702984333,
+      "verification_time": 0.11442947015166283,
+      "objective_value": "15773502691896257645091487805019574556476017512701268760186023264839777/10000000000000000000000000000000000000000000000000000000000000000000000",
+      "details": {
+        "objective_interval": [
+          "4732050807568877293527446341505872366942805253810380628055806979451933/3000000000000000000000000000000000000000000000000000000000000000000000",
+          "15773502691896257645091487805019574556476017512701268760186023264839777/10000000000000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "exact_side_coefficients": [
+          "1",
+          "1/3"
+        ],
+        "triangle_pairs_checked": 6,
+        "claimed_score_ignored": true,
+        "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+      },
+      "eval_time": 0.28585439920425415,
+      "seed": 0,
+      "strict": true,
+      "budget": {
+        "generation_seconds": 300,
+        "verification_seconds": 60,
+        "memory_bytes": 4294967296,
+        "threads": 1
+      },
+      "environment": {
+        "python": "3.13.12",
+        "platform": "linux",
+        "memory_limit_enforced": true,
+        "worker_cpu": 4
+      }
+    }
+  }
+}

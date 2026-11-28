@@ -1,0 +1,112 @@
+{
+  "task_id": "T097",
+  "route": "C",
+  "status": "pending_sol_review",
+  "classification": "upstream_solver_continuation",
+  "round1_objectives": [
+    73033,
+    73029
+  ],
+  "round2_objectives": [
+    73015
+  ],
+  "best": {
+    "task_id": "T097",
+    "config_id": "T097-C01",
+    "status": "pending_sol_review",
+    "old_objective": 73077,
+    "objective": 73015,
+    "attempt": "round2_seed200",
+    "seed": 200,
+    "search_seconds": 60,
+    "classification": "upstream_solver_continuation",
+    "upstream_version": "0.14.1",
+    "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round2_seed200/solution.json",
+    "solution_sha256": "2e11ddd4af95bec7722a4c573ba077f320a524570449eb3ee9b261c7ff163577",
+    "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra03/round1_seed9702/solution.json",
+    "warm_start_sha256": "58bd3312816abbb1cb498e41e5f559ca2188a6c068a9d43a202dee23a755f159",
+    "team_best_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round1_seed1/solution.json",
+    "team_best_sha256": "19f99f235227afbb451799ccd5db281392bc49a8b7e298cab1674aa65a8a2cd9",
+    "actual_search_final_objective": 73015,
+    "team_best_guard_objective": 73029,
+    "independent_check": {
+      "objective": 73015,
+      "customers": 1000,
+      "max_load": 131,
+      "route_count": 43,
+      "method": "All customers once, integer capacity sums, independent binary-search rounded edge distances including depot returns"
+    },
+    "strict_replay_valid": true,
+    "claimed_score_invariance": true,
+    "broken_rejected": true,
+    "regeneration_command": "taskset -c 3 .venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round2_seed200/reproduce.py --install",
+    "dependency_installation": "reproduce.py --install reads pinned dependencies.json; no .txt file is required.",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "mild_polish",
+        "seed": 200,
+        "seconds": 30.0,
+        "hyperparameters": {
+          "name": "mild_polish",
+          "budget_fraction": 0.5,
+          "neighbourhood": {
+            "num_neighbours": 110
+          },
+          "perturbation": {
+            "min_perturbations": 5,
+            "max_perturbations": 20
+          },
+          "ils": {
+            "history_length": 150,
+            "num_iters_no_improvement": 50000,
+            "exhaustive_on_best": true
+          }
+        },
+        "input_objective": 73042,
+        "solver_objective": 73017,
+        "retained_objective": 73017,
+        "iterations": 33855,
+        "warm_start_file": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round2_seed200/stage_1_warm_start.json",
+        "warm_start_sha256": "ee3e2bc4b4559556452b5048369c04a4e60d7b1dffd97d03c717080e9775f442",
+        "output_file": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round2_seed200/stage_1_solution.json",
+        "output_sha256": "715471ae885f60101a7351015adf9593a153a574787e06e0edd9f2c88b15a972"
+      },
+      {
+        "stage": 2,
+        "name": "stronger_explore",
+        "seed": 1000203,
+        "seconds": 30.0,
+        "hyperparameters": {
+          "name": "stronger_explore",
+          "budget_fraction": 0.5,
+          "neighbourhood": {
+            "num_neighbours": 75
+          },
+          "perturbation": {
+            "min_perturbations": 15,
+            "max_perturbations": 60
+          },
+          "ils": {
+            "history_length": 600,
+            "num_iters_no_improvement": 100000,
+            "exhaustive_on_best": true
+          }
+        },
+        "input_objective": 73017,
+        "solver_objective": 73015,
+        "retained_objective": 73015,
+        "iterations": 7605,
+        "warm_start_file": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round2_seed200/stage_2_warm_start.json",
+        "warm_start_sha256": "715471ae885f60101a7351015adf9593a153a574787e06e0edd9f2c88b15a972",
+        "output_file": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round2_seed200/stage_2_solution.json",
+        "output_sha256": "eabc2a1fd3f092dd0a56af32d24b4ae1c8ec5bb375069a47db9ca1a74bfccffa"
+      }
+    ]
+  },
+  "main_supplied_public_comparison": 72332,
+  "invalid_attempts": [],
+  "collaboration": "Round 1 shared C73029 as the team best. Root assigned A73042 as the C combination start and C73029 as an output guard. The two-stage continuation reached73015 directly, so the guard did not replace the searched construction. All source solutions and phase transitions are archived. A reported C73029 to A73025 continuation separately.",
+  "interpretation": "This improves the frozen own score73077. It is pinned upstream-solver continuation and does not exceed the supplied72332 record. Changes of start, parameters, runtime phases and seeds do not establish a single-factor causal effect.",
+  "checkpoint": "Both exchanges completed; evidence sealed; no added T097 search."
+}

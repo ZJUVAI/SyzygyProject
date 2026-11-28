@@ -1,0 +1,128 @@
+{
+  "task_id": "T094",
+  "config_id": "T094-C01",
+  "route": "C",
+  "status": "pending_sol_review",
+  "old_self_objective": 3861,
+  "main_supplied_public_human_comparison": 3846,
+  "team_threshold": 3860,
+  "best_objective": 3854,
+  "best_attempt": "round2_seed200",
+  "best_solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round2_seed200/solution.json",
+  "strict_replay_valid": true,
+  "independent_objective": 3854,
+  "claimed_score_invariance": true,
+  "broken_rejected": true,
+  "round1_results": [
+    {
+      "name": "round1_seed0",
+      "seed": 0,
+      "search_seconds": 60,
+      "trace_summary": {
+        "iterations": 40222,
+        "improvements": 0,
+        "restarts": 5,
+        "epochs": 79,
+        "mean_iterations_per_second": 671.0537215189873,
+        "min_temperature": 2,
+        "max_temperature": 7.72289,
+        "min_destroy": 3,
+        "max_destroy": 15,
+        "mean_acceptance": 0.1893518759493671
+      },
+      "objective": 3861
+    },
+    {
+      "name": "round1_seed1",
+      "seed": 1,
+      "search_seconds": 60,
+      "trace_summary": {
+        "iterations": 40059,
+        "improvements": 0,
+        "restarts": 5,
+        "epochs": 79,
+        "mean_iterations_per_second": 668.1799367088607,
+        "min_temperature": 2,
+        "max_temperature": 7.72289,
+        "min_destroy": 3,
+        "max_destroy": 15,
+        "mean_acceptance": 0.1832485481012658
+      },
+      "objective": 3861
+    }
+  ],
+  "round2_results": [
+    {
+      "name": "round2_seed200",
+      "seed": 200,
+      "search_seconds": 120,
+      "trace_summary": {
+        "iterations": 91041,
+        "improvements": 2,
+        "restarts": 11,
+        "epochs": 159,
+        "mean_iterations_per_second": 758.9952893081761,
+        "min_temperature": 2,
+        "max_temperature": 4,
+        "min_destroy": 3,
+        "max_destroy": 9,
+        "mean_acceptance": 0.13705537610062893,
+        "max_current_minus_best": 25,
+        "bound_rejections": 68698,
+        "restart_rejections": 11
+      },
+      "objective": 3854
+    },
+    {
+      "name": "round2_seed201",
+      "seed": 201,
+      "search_seconds": 120,
+      "trace_summary": {
+        "iterations": 86198,
+        "improvements": 0,
+        "restarts": 11,
+        "epochs": 159,
+        "mean_iterations_per_second": 718.4505220125786,
+        "min_temperature": 2,
+        "max_temperature": 4,
+        "min_destroy": 3,
+        "max_destroy": 9,
+        "mean_acceptance": 0.07314177735849056,
+        "max_current_minus_best": 25,
+        "bound_rejections": 73813,
+        "restart_rejections": 11
+      },
+      "objective": 3861
+    }
+  ],
+  "attempts": 4,
+  "invalid_attempts": [],
+  "component_provenance": {
+    "A": {
+      "source": "tasks/t094/runs/rsi_team_20261117_astra03/search.cpp",
+      "copied_function_sha256": "7c9e805c00173bde09f6ea3712dc0b922e55d9ee8dc74e1181c9cc7473180985",
+      "method": "critical operation slack weights; first four removals are nonadjacent"
+    },
+    "B": {
+      "source": "tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/elite_07_3861.json",
+      "method": "independently replayed distinct 3861 elite; Kendall distance 20 from the initial shared start"
+    },
+    "C": {
+      "source": "round1_diagnostics.json",
+      "method": "destruction cap 9, temperature cap 4, incumbent objective bound best+25, original insertion and pair local kernels"
+    }
+  },
+  "interpretation": "The second-round combination used A critical weights, B elite_07 and C bounded adaptive controls. The start and several search settings changed together. No single-factor effect is established.",
+  "checkpoint": "Two rounds and both exchanges complete. Search stopped; no added work queued.",
+  "build_environment": {
+    "compiler": "g++ (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0",
+    "flags": [
+      "-O3",
+      "-std=c++17"
+    ],
+    "cpu": 3,
+    "threads": 1
+  },
+  "winner_record": "winner_seed200.json",
+  "packaging_issue": "The first summary-writing command used the old system Python and failed on dict union. No candidate artifact changed. This sealing script was then run with the validated .venv Python."
+}

@@ -194,7 +194,14 @@
       },
       "unmatched_parameter_records": [],
       "ai_assisted_records": [],
-      "source_unattributed_records": []
+      "source_unattributed_records": [],
+      "sota_source_review": {
+        "checked_at": "2026-11-17",
+        "source_url": "https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/flowshop.dir/best_lb_up.txt",
+        "value": 3846,
+        "scope": "Same official configuration; strongest result found in the checked source, not an exhaustive proof of global novelty.",
+        "finding": "Taillard table lists Ta051 lower bound 3771 and upper bound 3846, attributed to RRMRP; permutation flowshop, 50 jobs and 20 machines."
+      }
     }
   },
   "review_status": "accepted_by_sol",

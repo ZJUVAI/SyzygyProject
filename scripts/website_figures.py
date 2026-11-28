@@ -3,6 +3,8 @@ from collections import Counter
 from fractions import Fraction
 from functools import cache
 from math import cos, pi, sin, sqrt
+import json
+from pathlib import Path
 
 
 def num(value):
@@ -118,6 +120,12 @@ def instance(task):
     raise ValueError(task)
 
 
+@cache
+def legacy_drawing_key(task_id):
+    migration = json.loads((Path(__file__).resolve().parents[1] / 'tasks/task_id_migration.json').read_text())
+    return next(int(row['previous_task_id'][1:]) for row in migration['tasks'] if row['task_id'] == task_id)
+
+
 def project(task_id, w, params):
     if task_id == 'T024':
         last = params['grid_size'] - 1
@@ -126,7 +134,8 @@ def project(task_id, w, params):
     if task_id == 'T084':
         return grid(w['pairs'], 'Demand splits · clockwise and counterclockwise',
                     '需求拆分 · 顺时针和逆时针')
-    t = int(task_id[1:])
+    # The numeric drawing-family keys predate the recorded task renumbering.
+    t = legacy_drawing_key(task_id)
     if t in (21, 40):
         points = [sphere_point(tuple(map(num,p))) for p in w.get('stereographic', w.get('points'))]
         result = {'kind': 'sphere', 'points': points}

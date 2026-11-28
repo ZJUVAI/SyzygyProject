@@ -26,4 +26,28 @@ Use `.venv/bin/python -m pytest tasks/t005 -q`. Result: **29 passed**. The tests
 
 The saved own-search result is seed 0, 160 fixed evolution iterations: 123 proposals passed feasibility and no proposal beat the initial side 2. The witness and replay metadata are under `data/results.json`.
 
+## Astra search reviewed on 2026-11-17
+
+The first reviewed result had conservative side about `1.5773602691896274`.
+The previous saved side was `1.5774897029`. A new pose search uses SLSQP for
+numerical proposals, then converts directions and translations to exact field
+elements. The exact checker certifies containment and pairwise separation.
+The search used seed 17 and a 20-second exploration budget. Time cutoffs depend
+on machine load. The saved witness supports exact replay.
+
+Sol reran the initial, baseline, and human programs. The new witness passed
+strict replay, an independent side calculation, full-result invariance under
+changed score fields, and rejection of a damaged construction. This improves
+the saved search result. It does not establish a public record or optimality.
+The first source archive and review are under `search/rsi_astra/triangle_seed17/`.
+An additional exact centroid contraction reduced the conservative side to
+about `1.5773502691896655`. This step used the search's own construction,
+seed 29, and 50 exact feasibility checks. It took about 0.37 seconds for the
+recorded generation. Sol repeated all review checks before saving this result.
+Its source archive and review are under `search/rsi_astra_refine/seed29/`.
+
+Validation: `scripts/search.py audit` reported 100 passed and zero failed.
+The final full suite reported 1449 passed and 32 subtests passed. The shared
+and modified-task tests also passed in a separate 167-test run.
+
 No Sol review or registry admission has been performed by this task agent.

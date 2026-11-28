@@ -1,0 +1,254 @@
+{
+  "task_id": "T097",
+  "route": "C",
+  "status": "pending_sol_review",
+  "old_objective": 73077,
+  "hyperparameters": {
+    "stages": [
+      {
+        "name": "mild_polish",
+        "budget_fraction": 0.5,
+        "neighbourhood": {
+          "num_neighbours": 110
+        },
+        "perturbation": {
+          "min_perturbations": 5,
+          "max_perturbations": 20
+        },
+        "ils": {
+          "history_length": 150,
+          "num_iters_no_improvement": 50000,
+          "exhaustive_on_best": true
+        }
+      },
+      {
+        "name": "stronger_explore",
+        "budget_fraction": 0.5,
+        "neighbourhood": {
+          "num_neighbours": 75
+        },
+        "perturbation": {
+          "min_perturbations": 15,
+          "max_perturbations": 60
+        },
+        "ils": {
+          "history_length": 600,
+          "num_iters_no_improvement": 100000,
+          "exhaustive_on_best": true
+        }
+      }
+    ]
+  },
+  "base_adapter": "tasks/t097/runs/rsi_sprint_20261117/pyvrp_base.py",
+  "base_adapter_sha256": "a31a6d08a8e527335cc1d70147ec39d89ac00fe6372c1fa361c41097f109370b",
+  "attempts": [
+    {
+      "name": "round1_seed0",
+      "seed": 0,
+      "search_seconds": 60,
+      "hyperparameters": {
+        "stages": [
+          {
+            "name": "mild_polish",
+            "budget_fraction": 0.5,
+            "neighbourhood": {
+              "num_neighbours": 110
+            },
+            "perturbation": {
+              "min_perturbations": 5,
+              "max_perturbations": 20
+            },
+            "ils": {
+              "history_length": 150,
+              "num_iters_no_improvement": 50000,
+              "exhaustive_on_best": true
+            }
+          },
+          {
+            "name": "stronger_explore",
+            "budget_fraction": 0.5,
+            "neighbourhood": {
+              "num_neighbours": 75
+            },
+            "perturbation": {
+              "min_perturbations": 15,
+              "max_perturbations": 60
+            },
+            "ils": {
+              "history_length": 600,
+              "num_iters_no_improvement": 100000,
+              "exhaustive_on_best": true
+            }
+          }
+        ]
+      },
+      "generation_seconds": 300,
+      "verification_seconds": 60,
+      "memory_bytes": 4294967296,
+      "threads": 1,
+      "cpu": 3,
+      "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round1_seed0/warm_start.json",
+      "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117/own_start.json",
+      "warm_start_sha256": "eacb7cb6c8bf3e60f72ae3ee5ab794fae9741e442d4ab52b0e54cf82837e8c6a",
+      "archive_sha256": {
+        "dependencies.json": "d52ff5420db5d10824ddd4e1416e51dfa5e5cf1a425838b04e36596803fd6377",
+        "warm_start.json": "eacb7cb6c8bf3e60f72ae3ee5ab794fae9741e442d4ab52b0e54cf82837e8c6a",
+        "candidate.py": "2125df3b86ea99dbd4959bca3abea5abc267f5c06439849e39151feb37da8c83",
+        "params.json": "157f217e4161f8b8645d66218c4803028ff7f14ca025a3182a879d33b5bbccc8",
+        "requirements.lock.txt": "9f381b2b4399c2873fadf0500989d2a7518c5292b4ee94cb02587cbcdffda760",
+        "INSTALL.txt": "11792e04be338561823259a13550882ffa0e36ea30e7d9306ed834c4a8cd9a84",
+        "reproduce.py": "bd42dc2949672f2b9b132bcf5b39c249ee877e98b4b11ffaabbd63e0209814ef"
+      },
+      "regeneration_command": "taskset -c 3 .venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round1_seed0/reproduce.py --install",
+      "result": {
+        "task_id": "T097",
+        "config_id": "T097-C01",
+        "validity": 1.0,
+        "combined_score": 1.059767502361946,
+        "objective": 73033,
+        "verification_status": "exact",
+        "generation_time": 60.760222516953945,
+        "verification_time": 0.16483132541179657,
+        "objective_value": 73033,
+        "details": {
+          "instance": "X-n1001-k43",
+          "customer_count": 1000,
+          "route_count": 43,
+          "route_count_unrestricted": true,
+          "capacity": 131,
+          "route_loads": [
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            130,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            69,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            124,
+            131,
+            131,
+            126,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            131,
+            130,
+            131
+          ],
+          "claimed_objective_ignored": true
+        },
+        "eval_time": 60.92802504077554,
+        "seed": 0,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 300,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 3
+        }
+      },
+      "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round1_seed0/solution.json",
+      "independent_check": {
+        "objective": 73033,
+        "customers": 1000,
+        "max_load": 131,
+        "route_count": 43,
+        "method": "All customers once, integer capacity sums, independent binary-search rounded edge distances including depot returns"
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "name": "mild_polish",
+          "seed": 0,
+          "seconds": 30.0,
+          "hyperparameters": {
+            "name": "mild_polish",
+            "budget_fraction": 0.5,
+            "neighbourhood": {
+              "num_neighbours": 110
+            },
+            "perturbation": {
+              "min_perturbations": 5,
+              "max_perturbations": 20
+            },
+            "ils": {
+              "history_length": 150,
+              "num_iters_no_improvement": 50000,
+              "exhaustive_on_best": true
+            }
+          },
+          "input_objective": 73077,
+          "solver_objective": 73036,
+          "retained_objective": 73036,
+          "iterations": 32306,
+          "warm_start_file": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round1_seed0/stage_1_warm_start.json",
+          "warm_start_sha256": "68fab6f72e34a7b3aaeabceb9d707d00f370b36cd203ebd4225aca6ec0bd1d5f",
+          "output_file": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round1_seed0/stage_1_solution.json",
+          "output_sha256": "597fee0b74ed84457bea497ae288cb41505f2484e33025a33848c35e06bbbeae"
+        },
+        {
+          "stage": 2,
+          "name": "stronger_explore",
+          "seed": 1000003,
+          "seconds": 30.0,
+          "hyperparameters": {
+            "name": "stronger_explore",
+            "budget_fraction": 0.5,
+            "neighbourhood": {
+              "num_neighbours": 75
+            },
+            "perturbation": {
+              "min_perturbations": 15,
+              "max_perturbations": 60
+            },
+            "ils": {
+              "history_length": 600,
+              "num_iters_no_improvement": 100000,
+              "exhaustive_on_best": true
+            }
+          },
+          "input_objective": 73036,
+          "solver_objective": 73033,
+          "retained_objective": 73033,
+          "iterations": 7354,
+          "warm_start_file": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round1_seed0/stage_2_warm_start.json",
+          "warm_start_sha256": "597fee0b74ed84457bea497ae288cb41505f2484e33025a33848c35e06bbbeae",
+          "output_file": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t097/runs/rsi_sprint_20261117_astra10/round1_seed0/stage_2_solution.json",
+          "output_sha256": "2454782eae057170f6d3a7cf2f7bc60db480f3d31eee333c89c6e3161a2b30ef"
+        }
+      ]
+    }
+  ]
+}

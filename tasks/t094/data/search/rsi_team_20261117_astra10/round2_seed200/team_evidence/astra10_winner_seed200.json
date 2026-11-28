@@ -1,0 +1,15 @@
+{
+  "task_id": "T094",
+  "config_id": "T094-C01",
+  "status": "pending_sol_review",
+  "attempt": "round2_seed200",
+  "objective": 3854,
+  "seed": 200,
+  "search_seconds": 120,
+  "solution": "tasks/t094/runs/rsi_team_20261117_astra10/round2_seed200/solution.json",
+  "solution_sha256": "6b79c40e368a95e90cc181f779ae98e2d17a930385fc4123c5d6d17363cda5ad",
+  "warm_start_sha256": "e29625afe033f923eb75686039c37edd27b0d7919b4e3035802324d8689a0454",
+  "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/elite_07_3861.json",
+  "regeneration_command": "taskset -c 3 .venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_team_20261117_astra10/round2_seed200/reproduce.py",
+  "verification_status": "exact"
+}

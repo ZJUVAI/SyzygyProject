@@ -139,7 +139,14 @@
         "evidence_state": "Reproduced locally and exactly checked; not a public record."
       },
       "source_review_date": "2026-11-09",
-      "source_review_scope": "AlphaEvolve paper, official problem page, and linked source notebook at repository commit 8f447457957deac61e28bf1676746f0753b3b2f8; a 2026-10 public issue was checked for later n=100 claims."
+      "source_review_scope": "AlphaEvolve paper, official problem page, and linked source notebook at repository commit 8f447457957deac61e28bf1676746f0753b3b2f8; a 2026-10 public issue was checked for later n=100 claims.",
+      "reporting_comparison": {
+        "human_best_value": null,
+        "human_best_status": "not_established_for_this_configuration",
+        "note": "Only a weak reconstructed classical baseline is established.",
+        "reviewed_at": "2026-11-17",
+        "scope": "Source-role audit of the existing archive; no change to the frozen normalization baseline."
+      }
     }
   },
   "additional_evidence": {

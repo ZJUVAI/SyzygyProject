@@ -206,6 +206,19 @@
         },
         "witness_file": "data/source/human_clarke_wright_77398.json",
         "provenance": "Deterministic Clarke-Wright savings construction from the published method."
+      },
+      "reporting_comparison": {
+        "human_best_value": null,
+        "human_best_status": "not_established_for_this_configuration",
+        "note": "The Clarke-Wright value is a weak baseline; attribution of the stronger public result is unspecified.",
+        "reviewed_at": "2026-11-17",
+        "scope": "Source-role audit of the existing archive; no change to the frozen normalization baseline."
+      },
+      "sota_source_review": {
+        "checked_at": "2026-11-17",
+        "source_url": "https://galgos.inf.puc-rio.br/cvrplib/en/bounds/257",
+        "value": 72332,
+        "scope": "Same official parameters; current table checked during the half-hour search. No exhaustive global novelty claim."
       }
     }
   },

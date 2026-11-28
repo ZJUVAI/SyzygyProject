@@ -1,0 +1,196 @@
+{
+  "task_id": "T005",
+  "configuration": "T005-C01",
+  "direction": "minimize",
+  "status": "pending_main_review",
+  "created_utc": "2026-11-17T13:56:08.454506+00:00",
+  "python": "3.13.12 (main, Mar 10 2026, 18:17:38) [Clang 21.1.4 ]",
+  "platform": "Linux-3.10.0-1160.el7.x86_64-x86_64-with-glibc2.31",
+  "search_seconds": 5.0,
+  "seeds": [
+    17,
+    29
+  ],
+  "command": "tasks/t001/runs/rsi_astra/runner.py --seconds 5 --seeds 17 29",
+  "comparison_witnesses_read": false,
+  "warm_start": null,
+  "results": [
+    {
+      "name": "initial",
+      "program": "tasks/t005/init_program.py",
+      "program_sha256": "0e18fc385bf7f659919a6ba90e892ef46e49f10e636d92c74bcdf06c6b7f96d7",
+      "result": {
+        "task_id": "T005",
+        "config_id": "T005-C01",
+        "validity": 1.0,
+        "combined_score": 0.788675134594813,
+        "objective": "[2,0]",
+        "verification_status": "certified",
+        "generation_time": 0.4653489775955677,
+        "verification_time": 0.5149921923875809,
+        "objective_value": "2",
+        "details": {
+          "objective_interval": [
+            "2",
+            "2"
+          ],
+          "exact_side_coefficients": [
+            "2",
+            "0"
+          ],
+          "triangle_pairs_checked": 6,
+          "claimed_score_ignored": true,
+          "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+        },
+        "eval_time": 0.9834856316447258,
+        "seed": 0,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 45,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 0
+        }
+      }
+    },
+    {
+      "name": "baseline",
+      "program": "tasks/t005/baseline.py",
+      "program_sha256": "03545d604e361c2b33bf95c0adb460478314c1942df5d5bc599cdbd01b8bdf81",
+      "result": {
+        "task_id": "T005",
+        "config_id": "T005-C01",
+        "validity": 1.0,
+        "combined_score": 0.788675134594813,
+        "objective": "[2,0]",
+        "verification_status": "certified",
+        "generation_time": 1.115687970072031,
+        "verification_time": 0.5149582475423813,
+        "objective_value": "2",
+        "details": {
+          "objective_interval": [
+            "2",
+            "2"
+          ],
+          "exact_side_coefficients": [
+            "2",
+            "0"
+          ],
+          "triangle_pairs_checked": 6,
+          "claimed_score_ignored": true,
+          "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+        },
+        "eval_time": 1.6332616917788982,
+        "seed": 0,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 45,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 0
+        }
+      }
+    },
+    {
+      "name": "evolution_seed17",
+      "program": "tasks/t005/evolution.py",
+      "program_sha256": "ec66c95112353654c9d4a442cc06f47bfdc7a125ca3db036eb03fef50594dff6",
+      "result": {
+        "task_id": "T005",
+        "config_id": "T005-C01",
+        "validity": 1.0,
+        "combined_score": 0.788675134594813,
+        "objective": "[2,0]",
+        "verification_status": "certified",
+        "generation_time": 1.7175547182559967,
+        "verification_time": 0.5150089003145695,
+        "objective_value": "2",
+        "details": {
+          "objective_interval": [
+            "2",
+            "2"
+          ],
+          "exact_side_coefficients": [
+            "2",
+            "0"
+          ],
+          "triangle_pairs_checked": 6,
+          "claimed_score_ignored": true,
+          "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+        },
+        "eval_time": 2.235316053032875,
+        "seed": 17,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 45,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 0
+        }
+      }
+    },
+    {
+      "name": "evolution_seed29",
+      "program": "tasks/t005/evolution.py",
+      "program_sha256": "ec66c95112353654c9d4a442cc06f47bfdc7a125ca3db036eb03fef50594dff6",
+      "result": {
+        "task_id": "T005",
+        "config_id": "T005-C01",
+        "validity": 1.0,
+        "combined_score": 0.788675134594813,
+        "objective": "[2,0]",
+        "verification_status": "certified",
+        "generation_time": 1.6668168157339096,
+        "verification_time": 0.5148729011416435,
+        "objective_value": "2",
+        "details": {
+          "objective_interval": [
+            "2",
+            "2"
+          ],
+          "exact_side_coefficients": [
+            "2",
+            "0"
+          ],
+          "triangle_pairs_checked": 6,
+          "claimed_score_ignored": true,
+          "domain_note": "Exact Q(sqrt(3)) pose subset; dense in all real poses, so the infimum is unchanged."
+        },
+        "eval_time": 2.1845089979469776,
+        "seed": 29,
+        "strict": true,
+        "budget": {
+          "generation_seconds": 45,
+          "verification_seconds": 60,
+          "memory_bytes": 4294967296,
+          "threads": 1
+        },
+        "environment": {
+          "python": "3.13.12",
+          "platform": "linux",
+          "memory_limit_enforced": true,
+          "worker_cpu": 0
+        }
+      }
+    }
+  ],
+  "limitations": "Wall-clock search depends on machine speed. Local resource runner is not a security sandbox. No public-record claim."
+}

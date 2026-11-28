@@ -36,3 +36,53 @@ The reference permutation was independently recomputed as 3846. The fixed seed-0
 - Sol must independently verify a key matrix quantity and exercise one valid result, one damaged permutation, a changed claimed score, a program error, and a timeout.
 - Sol must review the open-status sources and confirm the candidate export contains only the matrix JSON, not the saved witness or source records.
 - The exact optimum is unknown within the currently recorded interval 3771–3846. This task does not prove optimality.
+
+## SOTA search review, 2026-11-17
+
+Sol independently accepted a permutation with makespan 3861. The prior saved
+self-search score was 3873. The public same-instance best remains 3846 in
+Taillard's table, checked on 2026-11-17. This result does not exceed that record.
+
+The discovery run used seed 1 and 60 seconds of search. It combined full
+insertion descent, two-job block insertion, adaptive destruction, and a
+low-temperature acceptance schedule. Two 60-second seeds returned 3867 and
+3861. The alternative beam reconstruction and path-relinking profile did not
+beat 3861. Two 120-second extensions also returned 3861. Two paired 10-second
+ablations, starting from 3861, returned 3861 with and without block moves.
+They do not isolate the cause of the improvement from 3873.
+
+All 13 candidate evaluations were strictly valid. Main review recomputed all
+1000 operation completion times with integers, rejected a damaged permutation,
+and confirmed that false claimed scores do not change verification. The main
+review also ran the initial, traditional, and human programs. Search continued
+from an authorized prior self-search permutation; it was not an isolated model
+benchmark. Sources, parameters, starting construction, review evidence, and
+recompilation instructions are saved under `data/search/rsi_sota_20261117_astra10/`.
+The result record contains the exact witness and its replay command.
+
+## Cooperative task search, 2026-11-17
+
+Three Astra agents searched this task in separate directories and on separate
+CPUs. The old score was frozen at 3861. Main review reran the human program at
+3846. The agreed endpoint was a strict improvement over the old program or the
+reproduced human baseline; for this run the target was at most 3860.
+
+All six first-round runs, two 60-second seeds per agent, returned 3861. Route A
+shared critical-job weights. Route B shared eight distinct, strictly checked
+3861 permutations and their distances. Route C shared evidence that large
+perturbations produced weaker current solutions. The main agent also compared
+critical-path structure using exact forward and backward completion times.
+
+After this exchange, route A reached 3858. Route C combined route A's job
+weights, route B's `elite_07` start, and its own bounded adaptive search. Seed
+200 returned 3854 in a 120-second search. These combined changes do not isolate
+the causal contribution of any single component.
+
+Sol accepted 3854 after strict replay, an independent integer calculation of
+all 1000 operations, a damaged-permutation check, a false-score check, and runs
+of the initial, traditional, and human programs. This meets the old-program
+endpoint. It does not beat the checked public result of 3846 or prove optimality.
+The search is an authorized continuation from earlier self-search results.
+Sources, starting construction, parameters, hashes, and recompilation commands
+are in `data/search/rsi_team_20261117_astra10/round2_seed200/`. The task-local
+campaign retains the exchange records and the frozen comparison values.

@@ -1,0 +1,43 @@
+{
+  "round1_reported_to": [
+    "root",
+    "rsi_03",
+    "rsi_10"
+  ],
+  "provided_artifacts": {
+    "elite_manifest": "tasks/t094/runs/rsi_team_20261117_astra05/elite_candidates/manifest.json",
+    "suggested_pair": [
+      "elite_00_3861.json",
+      "elite_07_3861.json"
+    ],
+    "pair_kendall_distance": 48
+  },
+  "received_diagnostics": {
+    "route_a": "critical-job removal and bounded ejection chains kept 3861; chain intermediate cost bound may restrict search, not established by ablation",
+    "route_c": "adaptive temperature/destruction kept 3861, with current-state makespan reaching 3985; excessive drift is a hypothesis",
+    "root": "equal-score elites have different critical operation structures; defer extra structural controls until after round2"
+  },
+  "round2_applied": {
+    "single_control_change": "makespan <= best+30 for initialized, accepted and restarted islands",
+    "unchanged_controls": [
+      "local descent passes",
+      "crossover and relink frequency",
+      "elite quality margin",
+      "Kendall distance rule"
+    ],
+    "input_change": "use a round1 owned 3870 elite, Kendall distance57 from the primary3861 start, as the second input",
+    "causal_limit": "Input changes along with the acceptance guard. Outcomes do not isolate either effect."
+  },
+  "team_second_exchange": {
+    "reported_results": {
+      "route_a": 3858,
+      "route_c": 3854,
+      "route_b_first_seed": 3861
+    },
+    "route_a_shared_start": "elite_candidates/elite_00_3861.json",
+    "route_c_shared_start": "elite_candidates/elite_07_3861.json",
+    "acceptance": "primary reviewer is independently checking the team outputs",
+    "stop_instruction": "complete the already-running seed21 and archive; do not start further search",
+    "causal_scope": "The successful A/C runs combine shared starts and search changes. No single-component attribution is supported."
+  }
+}

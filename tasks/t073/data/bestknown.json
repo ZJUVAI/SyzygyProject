@@ -163,6 +163,12 @@
         "claimed_score_ignored": true,
         "source_review": "Sol checked the Dantus source table and Zhang et al. Table 2. The length-100 run-length encoded sequence matches the saved witness. All lag energies were independently computed with bit operations; malformed signs are rejected and forged scores ignored.",
         "snapshot_date": "2026-11-05"
+      },
+      "sota_source_review": {
+        "checked_at": "2026-11-17",
+        "source_url": "https://www2.chemistry.msu.edu/faculty/dantus/merit_factor_records.htm",
+        "value": 578,
+        "scope": "Same official parameters; current table checked during the half-hour search. No exhaustive global novelty claim."
       }
     }
   },

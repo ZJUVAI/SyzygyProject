@@ -200,7 +200,14 @@
       "review_status": "accepted_by_sol",
       "witness": "data/human_witness.json",
       "verification_status": "exact",
-      "claimed_score_ignored": true
+      "claimed_score_ignored": true,
+      "sota_source_review": {
+        "checked_at": "2026-11-17",
+        "source_url": "https://oeis.org/A014540/internal",
+        "value": 7234,
+        "scope": "Same official configuration; strongest result found in the checked source, not an exhaustive proof of global novelty.",
+        "finding": "Revision 41 dated 2026-09-14 states the n=28 value is 7233 or 7234; no coordinate witness is attached."
+      }
     }
   },
   "review_status": "accepted_by_sol",

@@ -1,0 +1,32 @@
+{
+  "round": 1,
+  "old": 73077,
+  "known": 72332,
+  "scores": {
+    "A": [
+      73051,
+      73042
+    ],
+    "B": [
+      73057,
+      73077
+    ],
+    "C": [
+      73033,
+      73029
+    ]
+  },
+  "methods": {
+    "A": "125 neighbours, perturbation 5-20, acceptance history 80",
+    "B": "60 neighbours, perturbation 20-80, acceptance history 1500",
+    "C": "Two 30-second phases with different neighbourhood, perturbation and history settings"
+  },
+  "next_round": {
+    "A": "Intensify C73029 for 60 seconds",
+    "B": "Combine feasible routes from six self-search witnesses, then short PyVRP refinement",
+    "C": "Two-phase search from A73042, retain C73029 as incumbent"
+  },
+  "stop": "One short combined run per agent, then switch to T095.",
+  "classification": "upstream_solver_continuation",
+  "upstream": "PyVRP 0.14.1"
+}

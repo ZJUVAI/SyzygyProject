@@ -209,6 +209,12 @@
         "seed": 0,
         "iterations": 500,
         "search_isolation": "starts from init_program.py; no reference or human witness reads"
+      },
+      "sota_source_review": {
+        "checked_at": "2026-11-17",
+        "source_url": "https://www.optimizizer.com/TA.php",
+        "value": 2006,
+        "scope": "Same official parameters; current table checked during the half-hour search. No exhaustive global novelty claim."
       }
     }
   },

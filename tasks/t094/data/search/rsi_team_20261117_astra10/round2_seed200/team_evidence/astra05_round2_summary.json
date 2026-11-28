@@ -1,0 +1,39 @@
+{
+  "status": "pending_sol_review",
+  "best": 3861,
+  "attempts": [
+    {
+      "round": 2,
+      "name": "seed20",
+      "seed": 20,
+      "objective": 3861,
+      "search_seconds": 120,
+      "generation_seconds": 120.15712873637676,
+      "iterations": 165666,
+      "path_relinks": 10355,
+      "drift_rejections": 104029,
+      "witness": "tasks/t094/runs/rsi_team_20261117_astra05/round2_seed20/solution.json"
+    },
+    {
+      "round": 2,
+      "name": "seed21",
+      "seed": 21,
+      "objective": 3861,
+      "search_seconds": 120,
+      "generation_seconds": 120.15970686078072,
+      "iterations": 159793,
+      "path_relinks": 9989,
+      "drift_rejections": 101398,
+      "witness": "tasks/t094/runs/rsi_team_20261117_astra05/round2_seed21/solution.json"
+    }
+  ],
+  "generation_seconds": 240.31683559715748,
+  "audit": {
+    "independent_makespan": 3861,
+    "damaged_permutation_rejected": true,
+    "declared_score_invariant": true,
+    "strict_replay_valid": true
+  },
+  "adopted_shared_diagnosis": "Route C observed accepted-state drift up to 3985. Add one acceptance policy: every initialized, accepted or restarted island state must have makespan <= current best + 30. Keep descent, crossover, relinking and elite-window controls unchanged.",
+  "input_change": "Keep frozen 3861 primary start; use an owned round1 score-3870 elite as the second start. Both files copied into each attempt."
+}

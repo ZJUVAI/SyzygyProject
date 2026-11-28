@@ -127,7 +127,14 @@
       "human_reference_json_value": 0.4776769416361765,
       "public_result_ai_assisted": true,
       "public_witness_pin": "a4ae9192fa75b7ffc6909ed018a712510062378b",
-      "scope_warning": "Tomar's 2026 0.30349081 bound uses a mixture of Gaussians, outside this single-Gaussian polynomial family."
+      "scope_warning": "Tomar's 2026 0.30349081 bound uses a mixture of Gaussians, outside this single-Gaussian polynomial family.",
+      "reporting_comparison": {
+        "human_best_value": null,
+        "human_best_status": "not_established_for_this_configuration",
+        "note": "The reported human value is for the unrestricted problem; membership in this candidate family is not established.",
+        "reviewed_at": "2026-11-17",
+        "scope": "Source-role audit of the existing archive; no change to the frozen normalization baseline."
+      }
     }
   },
   "review_status": "accepted_by_sol",

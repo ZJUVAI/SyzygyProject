@@ -1,0 +1,16 @@
+{
+  "task_id": "T094",
+  "route": "C: measured adaptive control on one trajectory",
+  "status": "pending_sol_review",
+  "old_self_objective": 3861,
+  "strict_improvement_target": 3860,
+  "warm_start": "tasks/t094/runs/rsi_team_20261117/own_start.json",
+  "round1_seeds": [0, 1],
+  "round1_seconds": 60,
+  "cpu": 3,
+  "threads": 1,
+  "generation_seconds": 300,
+  "verification_seconds": 60,
+  "hyperparameters": {"base_destroy": 3, "max_destroy": 15, "base_temperature": 2, "passes": 4, "pair_moves": 20, "level_seconds": 3, "restart_seconds": 10, "epoch_seconds": 0.75},
+  "communication": "After both first-round seeds, report to root, rsi_03, rsi_05; wait for the root's combined plan before round 2."
+}

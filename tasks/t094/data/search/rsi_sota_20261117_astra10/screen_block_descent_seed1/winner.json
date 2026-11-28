@@ -1,0 +1,44 @@
+{
+  "task_id": "T094",
+  "config_id": "T094-C01",
+  "status": "pending_sol_review",
+  "old_self_best": 3873,
+  "objective": 3861,
+  "archive_comparison_supplied_by_main": 3846,
+  "attempt": "screen_block_descent_seed1",
+  "seed": 1,
+  "search_seconds": 60,
+  "solution": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+  "solution_sha256": "d614abf2e09d2faac0a188aa15a826a4342e8baf9a63bf1a1f1d6b24a610240b",
+  "warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/warm_start.json",
+  "warm_start_source": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117/own_start.json",
+  "warm_start_sha256": "92b55f4a40b25436aef47578194e70dec4bbd26ef3f6747cbd874a2f82a8ffb2",
+  "regeneration_command": "taskset -c 3 /C20545/home/zhuminfeng/SyzygyProject/.venv/bin/python /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/reproduce.py",
+  "strict_replay_command": "taskset -c 3 .venv/bin/python -m mathbench replay T094 /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json --output /C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/repeat_replay",
+  "attempt_count": 13,
+  "invalid_attempts": [],
+  "paired_ablation": {
+    "changed_parameter": "pair_moves",
+    "paired_warm_start": "/C20545/home/zhuminfeng/SyzygyProject/tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed1/solution.json",
+    "pairs": [
+      {
+        "seed": 201,
+        "seconds_each": 10,
+        "full_objective": 3861,
+        "without_pair_moves_objective": 3861,
+        "full_attempt": "ablation_full_seed201",
+        "without_pair_attempt": "ablation_no_pairs_seed201"
+      },
+      {
+        "seed": 202,
+        "seconds_each": 10,
+        "full_objective": 3861,
+        "without_pair_moves_objective": 3861,
+        "full_attempt": "ablation_full_seed202",
+        "without_pair_attempt": "ablation_no_pairs_seed202"
+      }
+    ],
+    "interpretation": "Two paired local comparisons from the same post-search incumbent. Other neighborhood, temperature and relinking settings are unchanged. These runs do not attribute the full 3873-start improvement to pair insertion."
+  },
+  "verification_status": "exact"
+}

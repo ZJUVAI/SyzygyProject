@@ -1,0 +1,6 @@
+{
+  "stages": [
+    {"name":"mild_polish","budget_fraction":0.5,"neighbourhood":{"num_neighbours":110},"perturbation":{"min_perturbations":5,"max_perturbations":20},"ils":{"history_length":150,"num_iters_no_improvement":50000,"exhaustive_on_best":true}},
+    {"name":"stronger_explore","budget_fraction":0.5,"neighbourhood":{"num_neighbours":75},"perturbation":{"min_perturbations":15,"max_perturbations":60},"ils":{"history_length":600,"num_iters_no_improvement":100000,"exhaustive_on_best":true}}
+  ]
+}

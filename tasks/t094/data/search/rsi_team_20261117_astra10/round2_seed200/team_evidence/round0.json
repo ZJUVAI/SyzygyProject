@@ -1,0 +1,29 @@
+{
+  "round": 0,
+  "decision": "Use three distinct approaches on T094, then exchange before round 2.",
+  "frozen_stop_target": 3860,
+  "old_program": 3861,
+  "human_baseline": 3846,
+  "agents": {
+    "rsi_03": {
+      "cpu": 1,
+      "method": "critical-path large neighborhoods and multi-job repair"
+    },
+    "rsi_05": {
+      "cpu": 2,
+      "method": "diverse elite pool and path relinking",
+      "shared_prior_witness": "tasks/t094/runs/rsi_sota_20261117_astra10/screen_block_descent_seed0/solution.json",
+      "shared_prior_value": 3867
+    },
+    "rsi_10": {
+      "cpu": 3,
+      "method": "adaptive temperature, destruction and restarts"
+    }
+  },
+  "prior_evidence": {
+    "beam_profile": "Two 60-second runs from 3873 stayed 3873.",
+    "block_profile": "Two 60-second runs reached 3867 and 3861. Two 120-second extensions stayed 3861.",
+    "ablation": "Short post-search paired runs do not isolate the cause of the improvement."
+  },
+  "next_gate": "Two seeds of 60 seconds per agent, then compare exact results and exchange artifacts."
+}

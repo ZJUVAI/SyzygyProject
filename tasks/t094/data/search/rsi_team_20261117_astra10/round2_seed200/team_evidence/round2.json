@@ -1,0 +1,46 @@
+{
+  "task_id": "T094",
+  "status": "endpoint_met_after_sol_review",
+  "old_program": 3861,
+  "human_baseline": 3846,
+  "known_best": 3846,
+  "new_reviewed_best": 3854,
+  "stop_rule": "Strict improvement over frozen old program OR reproduced human baseline.",
+  "old_program_beaten": true,
+  "human_baseline_beaten": false,
+  "sota_beaten": false,
+  "rounds_completed": 2,
+  "round1": {
+    "A": [
+      3861,
+      3861
+    ],
+    "B": [
+      3861,
+      3861
+    ],
+    "C": [
+      3861,
+      3861
+    ]
+  },
+  "round2": {
+    "A": [
+      3858,
+      3861
+    ],
+    "B": [
+      3861,
+      3861
+    ],
+    "C": [
+      3854,
+      3861
+    ]
+  },
+  "main_review": "tasks/t094/runs/rsi_team_20261117_astra10/round2_seed200/main_review/review.json",
+  "scope": "Three-agent cooperative own-history continuation; no isolated-model or single-component causal claim.",
+  "formal_search_attempts": 12,
+  "smoke_attempts": 1,
+  "failed_attempts": 0
+}

@@ -134,7 +134,14 @@
         "evidence_state": "Board base-32767 Horner baseline; explicitly a challenge bar and not a record.",
         "ai_provenance": "Not stated."
       },
-      "survey_scope_note": "The cited sources and board state were checked on 2026-11-06. No exact M61 complexity proof was found there. This statement is limited to the reviewed sources."
+      "survey_scope_note": "The cited sources and board state were checked on 2026-11-06. No exact M61 complexity proof was found there. This statement is limited to the reviewed sources.",
+      "reporting_comparison": {
+        "human_best_value": null,
+        "human_best_status": "not_established_for_this_configuration",
+        "note": "The base-3 construction is a baseline, not a literature record.",
+        "reviewed_at": "2026-11-17",
+        "scope": "Source-role audit of the existing archive; no change to the frozen normalization baseline."
+      }
     }
   },
   "snapshot_date": "2026-11-06",

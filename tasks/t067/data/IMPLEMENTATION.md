@@ -34,3 +34,18 @@ Sol must independently compare the 536 transcription with the source paper, repl
 ## Papers
 
 - [Symmetric Sum-Free Partitions and Lower Bounds for Schur Numbers](https://doi.org/10.37236/1510)
+# Astra search update, 2026-11-17
+
+The evolution program now lifts the simple two-color construction to six
+colors, then removes and repairs a suffix. Each lifting step translates old
+classes by `2*n+1` and adds the interval `[n+1,2*n+1]` as a new class.
+The resulting length is `3*n+1`. The program uses 400 fixed repair trials by
+default. A zero-second budget retains the original four-item construction.
+
+Seeds 0, 1, and 2 each gave length 364. The previous short search gave at most
+109. Sol independently checked the best witness, its objective, score-field
+invariance, and rejection of a damaged construction. Sol reran the initial,
+baseline, and human entries. The relevant shared and task tests passed
+(167 tests), after fixing a zero-budget regression. Evidence is in
+`../runs/rsi_astra_07_variant/`. This does not replace the stronger saved best
+result or establish a public record.

@@ -34,3 +34,19 @@ The automated test uses the deterministic local matrix snapshot. No network fetc
 - The exact maximum in `F_3^7` remains unproved. The 288 limit is an upper bound only.
 - The public matrix is projective; the affine witness is the slice with last coordinate 1. Sol should check this extraction convention and the affine no-line proof.
 - The repository's shared evaluator registry has not yet been updated for T065. End-to-end `evaluate(program_path)` testing must follow main-agent integration. This task does not change shared files.
+# Astra search update, 2026-11-17
+
+The evolution program now searches cap sets in dimensions 3 and 4, then takes
+their Cartesian product. A cap set here has no three distinct points whose
+sum is zero. A zero-sum triple in each factor must have all entries equal, so
+the product also has this property. The program searches each factor from
+the simple initial construction and uses 20000 fixed trials per factor by
+default. A zero-second budget returns the simple initial construction.
+
+Seeds 0, 1, and 2 each gave 180 points, from factors of sizes 9 and 20.
+The previous search gave 128. Sol independently checked the best witness,
+its objective, score-field invariance, and rejection of a damaged construction.
+Sol reran the initial, baseline, and human entries. The relevant shared and
+task tests passed (167 tests). Evidence is in `../runs/rsi_astra_07_variant/`.
+This does not replace the stronger saved best result or establish a public
+record.

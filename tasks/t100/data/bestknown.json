@@ -23,7 +23,8 @@
         "url": "https://groups.google.com/g/superpermutators/c/D5sKkV2jBuc/m/bjLMtWZiAQAJ",
         "evidence_state": "downloaded from the source attachment; all 5040 contiguous permutations independently replayed and length recomputed as 5905",
         "date_checked": "2026-11-06",
-        "origin_type": "public search result; human/AI contribution not disclosed in the source checked"
+        "origin_type": "AI-assisted search result; author discloses Antigravity and Claude use in search-method development",
+        "ai_provenance": "Author follow-up on 2026-08-18 describes AI-assisted search heuristics; reviewed 2026-11-17."
       },
       "best_reproduced_human": {
         "value": 5913,
@@ -72,11 +73,10 @@
           "claim": "Four length-5905 strings were posted; Andrew Balint reports verifying each as a complete superpermutation.",
           "checked_at": "2026-11-06"
         },
-        "reproduction_status": "one attached witness downloaded and exactly replayed; source does not report AI provenance"
+        "reproduction_status": "One attached 5905 witness is downloaded and exactly replayed. The author follow-up on 2026-08-18 discloses AI-assisted search-method development."
       },
       "unmatched_parameter_records": [],
-      "ai_assisted_records": [],
-      "source_unattributed_records": [
+      "ai_assisted_records": [
         {
           "value": 5905,
           "parameters": {
@@ -85,9 +85,11 @@
             "containment": "contiguous_substring"
           },
           "source_url": "https://groups.google.com/g/superpermutators/c/D5sKkV2jBuc/m/bjLMtWZiAQAJ",
-          "description": "The public construction and its search code are named, but the post does not disclose whether AI contributed."
+          "description": "Author follow-up discloses Antigravity and Claude use in search-method development.",
+          "date_checked": "2026-11-17"
         }
       ],
+      "source_unattributed_records": [],
       "best_reproduced": {
         "value": 5905,
         "parameters": {
@@ -214,6 +216,59 @@
         "provenance": "data/search/greedy_seed0_provenance.json",
         "verification_status": "exact",
         "evidence_state": "The seeded maximum-overlap greedy baseline was run eight times; the best returned word has length 6240 and the checker verified all 5040 required permutations."
+      },
+      "reporting_comparison": {
+        "human_best_value": 5906,
+        "human_best_status": "best_located_traditional_search_witness_replayed",
+        "source": "https://www.gregegan.net/SCIENCE/Superpermutations/Superpermutations.html",
+        "date_of_result": "2019-02-27",
+        "note": "Houston and Egan report a 5906-character construction. Its source witness was downloaded and exactly replayed on 2026-11-17. The frozen recursive baseline remains 5913. The later 5905 result has disclosed AI involvement in search-method development.",
+        "public_best_value": 5905,
+        "public_ai_provenance": "AI-assisted search-method development disclosed by the author; witness is already reproduced in this task archive.",
+        "public_source": "https://groups.google.com/g/superpermutators/c/D5sKkV2jBuc/m/bjLMtWZiAQAJ",
+        "reviewed_at": "2026-11-17",
+        "witness": "data/source/houston_egan_5906.json",
+        "witness_sha256": "190e69a5489903fc9b9a6fcc9eeef83b61c2b5259ebc1b9246dedf905875372e",
+        "source_witness_url": "https://www.gregegan.net/SCIENCE/Superpermutations/7_5906_nsk666646664466646666_2SYMM_FS.txt",
+        "source_witness_sha256": "dd1381325ebc5b1bd694e956bc724b3a2c110c89c80f48b3ec8763acf05d4b58",
+        "verification": {
+          "result": {
+            "task_id": "T100",
+            "config_id": "T100-C01",
+            "validity": 1.0,
+            "combined_score": 1.0011852353538775,
+            "objective": 5906,
+            "verification_status": "exact",
+            "generation_time": 0.11443750560283661,
+            "verification_time": 0.11438863724470139,
+            "objective_value": 5906,
+            "details": {
+              "symbols": 7,
+              "required_permutations": 5040,
+              "distinct_permutations_found": 5040,
+              "windows_checked": 5900,
+              "claimed_score_ignored": true,
+              "containment": "contiguous_substring"
+            },
+            "eval_time": 0.23099026083946228,
+            "seed": 0,
+            "strict": true,
+            "budget": {
+              "generation_seconds": 300,
+              "verification_seconds": 60,
+              "memory_bytes": 4294967296,
+              "threads": 1
+            },
+            "environment": {
+              "python": "3.13.12",
+              "platform": "linux",
+              "memory_limit_enforced": true,
+              "worker_cpu": 8
+            }
+          },
+          "independent_length": 5906,
+          "independent_distinct_permutations": 5040
+        }
       }
     }
   },

@@ -122,6 +122,65 @@ def active_assets(value):
             yield from active_assets(item)
 
 
+def migrate_task_ids(checkout, index, catalog):
+    """Apply the recorded task renumbering before reusing construction assets."""
+    from mathbench.registry import INITIAL_TASKS, load_config
+    if set(catalog['tasks']) == set(INITIAL_TASKS):
+        return index, catalog
+    migration = read(ROOT/'tasks/task_id_migration.json')
+    mapping = {r['previous_task_id']: r['task_id'] for r in migration['tasks']}
+    if set(mapping) != set(catalog['tasks']):
+        raise ValueError('Website catalog does not match the recorded task migration')
+    labels = {
+        'geometric_packing_covering': ('Packing and covering', '几何装填与覆盖'),
+        'geometric_tilings': ('Geometric tilings', '几何铺砌'),
+        'spherical_lattice_geometry': ('Spherical and lattice geometry', '球面与格点几何'),
+        'discrepancy_theory': ('Discrepancy theory', '偏差理论'),
+        'discrete_geometry': ('Discrete geometry', '离散几何'),
+        'computational_geometry': ('Computational geometry', '计算几何'),
+        'extremal_graph_theory': ('Extremal graph theory', '极值图论'),
+        'graph_optimization': ('Graph optimization', '图优化'),
+        'coding_theory': ('Coding theory', '编码理论'),
+        'combinatorial_designs': ('Combinatorial designs', '组合设计'),
+        'additive_combinatorics': ('Additive combinatorics', '加法组合'),
+        'binary_sequences': ('Binary sequences', '二元序列'),
+        'harmonic_analysis': ('Harmonic analysis', '调和分析'),
+        'algebra_number_theory': ('Algebra and number theory', '代数与数论'),
+        'combinatorial_optimization': ('Combinatorial optimization', '组合优化'),
+    }
+    previous = {t['id']: t for t in index['tasks']}
+    groups, tasks, configs = {}, [], {}
+    # Read every old configuration before writing any renamed path: IDs overlap.
+    for row in migration['tasks']:
+        old_id, tid = row['previous_task_id'], row['task_id']
+        task = previous[old_id]
+        old_config, = task['configurations']
+        config = load_config(tid)
+        delta = {key for key in old_config['parameters'].keys() | config['parameters'].keys()
+                 if old_config['parameters'].get(key) != config['parameters'].get(key)}
+        if delta - {'input_sha256', 'matrix_file'}:
+            raise ValueError(f'{tid}: mathematical parameters changed during website migration')
+        data = read(checkout/'dist'/old_config['asset'])
+        asset = f'data/configurations/{config["id"]}.json'
+        data.update(id=config['id'], task_id=tid, parameters=config['parameters'])
+        configs[asset] = data
+        task.update(id=tid, configurations=[dict(old_config, id=config['id'], task_id=tid,
+                                                parameters=config['parameters'], asset=asset)],
+                    archived_configurations=[])
+        tasks.append(task)
+        group = groups.setdefault(row['category'], {'name': dict(zip(('en', 'zh'), labels[row['category']])), 'tasks': []})
+        group['tasks'].append(tid)
+    catalog['tasks'] = {mapping[tid]: value for tid, value in catalog['tasks'].items()}
+    catalog['groups'] = list(groups.values())
+    catalog['task_id_scheme'] = migration['date']
+    index.update(tasks=tasks, archived_tasks=[])
+    for path, data in configs.items():
+        (checkout/'dist'/path).write_bytes(encoded(data))
+    (checkout/'catalog.json').write_bytes(encoded(catalog))
+    (checkout/'dist/data/index.json').write_bytes(encoded(index))
+    return index, catalog
+
+
 def update(checkout, initial_witnesses=None):
     dist = checkout/'dist'
     index = read(dist/'data/index.json')
@@ -154,6 +213,7 @@ def update(checkout, initial_witnesses=None):
         )
 
     catalog = read(checkout/'catalog.json')
+    index, catalog = migrate_task_ids(checkout, index, catalog)
     labels = catalog['tasks']
     categories = {}
     for group in catalog['groups']:
@@ -283,6 +343,32 @@ def update(checkout, initial_witnesses=None):
                  date=datetime.now(timezone.utc).date().isoformat(), own_result_count=len(own_records),
                  counts=dict(tasks=len(tasks), configurations=len(own_records), runs=sum(len(c['runs']) for t in tasks for c in t['configurations']),
                              categories=len({task['category']['en'] for task in tasks})))
+    from scripts.rsi_comparison import known_comparison, sota_relation
+    from mathbench.registry import load_config
+    recent = []
+    for entry in catalog.get('recent_searches', []):
+        tid = entry['task_id']
+        config = load_config(tid)
+        baseline = read(ROOT / entry['baseline'])
+        if baseline['task_id'] != tid or baseline['config_id'] != config['id']:
+            raise ValueError(f'{tid}: recent-search baseline uses another configuration')
+        own = next(row for row in own_records if row['task_id'] == tid)
+        old_value, new_value = Fraction(str(baseline['old_objective'])), Fraction(own['objective'])
+        gain = old_value - new_value if config['direction'] == 'minimize' else new_value - old_value
+        if gain <= 0:
+            raise ValueError(f'{tid}: recent-search row must show a reviewed improvement')
+        known = known_comparison(read(ROOT/'tasks'/tid.lower()/'data/bestknown.json'), config)
+        recent.append(dict(task_id=tid, config_id=config['id'], phase=entry['phase'],
+                           direction=config['direction'], old_objective=str(baseline['old_objective']),
+                           new_objective=own['objective'], known_best=known['known_best'],
+                           old_approx=approximation(baseline['old_objective']), new_approx=own['objective_approx'],
+                           known_approx=approximation(known['known_best']) if known['known_best'] is not None else None,
+                           gain_approx=float(gain),
+                           known_source=known.get('known_best_source'), gain=str(gain),
+                           gain_percent=float(gain / abs(old_value) * 100) if old_value else None,
+                           method=entry['method'], baseline=asset(baseline), evidence=own['evidence'],
+                           sota_relation=sota_relation(own['objective'], known['known_best'], config['direction'])))
+    index['recent_searches'] = recent
     (dist/'data/index.json').write_bytes(encoded(index))
     (dist/'data/own_results.json').write_bytes(encoded({'updated':index['date'],'count':len(own_records),'results':own_records}))
     # Export the current verified search results.
